@@ -1,0 +1,288 @@
+{
+ "date": "Sunday, November 29, 2026",
+ "editions": {
+  "star": [
+   {
+    "id": "cygnus",
+    "section": "Space",
+    "page": 1,
+    "headline": "A Cargo Ship Named for an Apollo Hero Heads for Orbit",
+    "deck": "Eleven thousand pounds of food, tools and science gear are bound for the space station.",
+    "body": [
+     "A cargo ship called Cygnus is set to leave Florida this weekend. It is loaded with about 11,000 pounds of food, spare parts and science equipment. All of it is meant for the astronauts living aboard the International Space Station.",
+     "The ship rides up on a Falcon 9 rocket from Cape Canaveral. If the weather holds, it climbs away Sunday morning. Thick clouds could push the launch to Monday.",
+     "Two days later it catches up with the station, but it does not dock on its own. Astronauts Jessica Watkins and Luke Delaney reach out with a robot arm, grab the ship, and bolt it to the station.",
+     "This one carries a name. It is the S.S. James A. Lovell, after the astronaut who commanded Apollo 13. It will stay attached to the station until May."
+    ],
+    "fact": "This is only the third flight of Cygnus XL, the stretched version of the cargo ship.",
+    "talk": "Everything on the space station has to be flown up from Earth. What would be the hardest part of living somewhere that nothing can be delivered quickly? Give a reason."
+   },
+   {
+    "id": "parade",
+    "section": "Nation",
+    "page": 2,
+    "headline": "For the First Time in 100 Years, the Parade Skipped Thanksgiving",
+    "deck": "A storm with high wind pushed the Macy's parade to Saturday morning.",
+    "body": [
+     "The Macy's Thanksgiving Day Parade has run every November for a hundred years. This year it did not run on Thanksgiving. A storm was moving in, and the wind was the problem.",
+     "New York has a firm rule about the giant balloons. If the steady wind climbs past 23 miles an hour, they stay on the ground. Forecasts on Wednesday called for wind well above that line. The gusts were expected to be stronger still.",
+     "City officials, the police and Macy's made the call together on Wednesday evening. Crews had already begun filling the balloons with helium. All of it had to come back out.",
+     "The parade went ahead on Saturday morning instead. In a century it had never landed on any day but Thanksgiving. Philadelphia kept its own parade on Thursday, but left its balloons packed away."
+    ],
+    "fact": "The last time wind kept the Macy's balloons on the ground was 1971.",
+    "talk": "The city could have held the parade on Thanksgiving without any balloons. Instead it moved the whole parade to another day. Which choice would you have made, and why?"
+   },
+   {
+    "id": "starmind",
+    "section": "Tech",
+    "page": 2,
+    "headline": "A Plan to Put Computers in Orbit Clears Its First Hurdle",
+    "deck": "Regulators say SpaceX may eventually launch up to a million small satellites that work as data centers.",
+    "body": [
+     "The Federal Communications Commission said yes this week to an unusual request. SpaceX wants to put data centers in orbit. The agency approved up to one million small satellites for the job.",
+     "A data center is a building full of computers. They run the apps and websites people use every day. They also burn through enormous amounts of power and need constant cooling.",
+     "The idea is that space solves both problems at once. Sunlight up there is steady, and space itself is cold. SpaceX calls the project Starmind.",
+     "Nothing is launching soon. The approval gives the company until 2033 to put up the first one, and until 2040 to finish the whole thing.",
+     "Not everyone is pleased. Amazon, Viasat and a group of astronomers all objected. They worry about crowding, about broken pieces of old satellites, and about bright objects getting in the way of telescopes."
+    ],
+    "fact": "The approval sets a long clock: the first satellite by 2033, and the full set by 2040.",
+    "talk": "The company says space is a better place for computers. Astronomers say too many satellites will ruin their view. How should people decide between two good reasons like that? Give a reason."
+   },
+   {
+    "id": "game",
+    "section": "Sports",
+    "page": 3,
+    "headline": "Ohio State Shuts Out Michigan, 45 to 0",
+    "deck": "The biggest rivalry in the Big Ten produced Ohio State's most lopsided win in the series.",
+    "body": [
+     "Ohio State beat Michigan 45 to 0 on Saturday at Ohio Stadium. The two schools have been playing each other since 1897. Fans simply call it The Game.",
+     "Michigan never scored. It was the first time Ohio State had shut Michigan out since 1962. It was also the largest win Ohio State has ever managed in this rivalry.",
+     "Jeremiah Smith scored three touchdowns for Ohio State. That gave him the Big Ten record for touchdowns in a single season.",
+     "Michigan still leads the rivalry overall. Across more than a hundred years of games, Michigan has won more of them than Ohio State has. The two teams meet again next November."
+    ],
+    "fact": "The most lopsided game in this rivalry was not Saturday's. Michigan won 86 to 0 in 1902.",
+    "talk": "This rivalry is more than a hundred years old. What makes people care so much about one game between the same two teams every single year? Give a reason."
+   },
+   {
+    "id": "armadillo",
+    "section": "Animals",
+    "page": 3,
+    "headline": "The Oregon Zoo Introduces a Baby Armadillo Named Rook",
+    "deck": "Three-banded armadillos are the only ones that can shut themselves into a complete ball.",
+    "body": [
+     "The Oregon Zoo has announced a new arrival. A three-banded armadillo named Rook was born in late September. The zoo waited until last week to share the news.",
+     "Rook's parents are named Max and Toby. Young armadillos spend their first weeks out of sight, so keepers gave the family quiet time first.",
+     "Three-banded armadillos are unusual. They are the only ones that can curl into a tight ball. The shell closes over the top like a lid. Every other kind has to run or dig to escape trouble.",
+     "They come from South America, where they feed on ants and termites. The shell is bone underneath, with tough plates on the outside."
+    ],
+    "fact": "A three-banded armadillo can roll up so completely that the last gap in its shell disappears.",
+    "talk": "The zoo waited weeks before telling anyone about Rook. Why might a zoo hold off on announcing a baby animal? Give a reason."
+   },
+   {
+    "id": "escapade",
+    "section": "Space",
+    "page": 4,
+    "headline": "Two Spacecraft Take One Last Look at Home",
+    "deck": "The twin ESCAPADE probes photographed Earth on their way out toward Mars.",
+    "body": [
+     "NASA has released pictures of Earth taken by two small spacecraft. They are named Blue and Gold, and together the pair is called ESCAPADE. The pictures were their goodbye.",
+     "Earlier this month both swung past Earth. Each one fired its engine for about nine minutes while our planet's gravity pulled it along. Together those two effects flung it toward Mars.",
+     "NASA had never used that trick to start a trip to Mars before. Blue went first, on November 7, and Gold followed two days later.",
+     "Now the pair begin a cruise of roughly ten months. They should arrive at Mars in September 2027. There they will study how the thin Martian air leaks away into space."
+    ],
+    "fact": "Before swinging past us, the two spacecraft waited in a far-off parking orbit beyond the Moon.",
+    "talk": "Both spacecraft used Earth's own pull to speed themselves up. Why would engineers want help from gravity instead of simply carrying more fuel? Give a reason."
+   },
+   {
+    "id": "rhinos",
+    "section": "Animals",
+    "page": 4,
+    "headline": "Two Rhino Calves Arrive Two Days Apart",
+    "deck": "A conservation center in Ohio welcomed a male and then a female in the same week.",
+    "body": [
+     "A wildlife center in Ohio called The Wilds has two new southern white rhinos. A male was born on November 12, and a female followed on November 14.",
+     "The male is a sixth-generation calf. His family line at the center goes back six generations. Staff there say no rhino like that has ever been born outside Africa.",
+     "The Wilds is not an ordinary zoo. The animals live out on wide pasture, much closer to the way a herd would move in the wild.",
+     "Southern white rhinos nearly disappeared a little over a hundred years ago. Careful protection slowly brought them back. Centers like this one keep the numbers climbing."
+    ],
+    "fact": "The male calf is the sixth generation of his family to be born at the center.",
+    "talk": "It took many people many years to bring these animals back from the edge. What makes a job like that worth doing? Give a reason."
+   },
+   {
+    "id": "fooddrive",
+    "section": "Kids Making News",
+    "page": 5,
+    "headline": "Ninth Graders on Long Island Fill a Food Pantry",
+    "deck": "A month-long collection at Massapequa gathered hundreds of cans and boxes.",
+    "body": [
+     "Ninth graders at Massapequa High School spent a month collecting food. The drive ran from the start of October into early November.",
+     "They gathered hundreds of cans of vegetables, jars of gravy and boxes of pasta. All of it is headed to a food pantry near the school.",
+     "The students belong to the National Junior Honor Society. The group runs this drive every year ahead of Thanksgiving.",
+     "A food pantry hands out groceries to families who need them. Pantries are at their busiest in the weeks around the holidays.",
+     "Food drives like this one are common in the fall. Schools across Long Island run them before the holidays."
+    ],
+    "fact": "The collection ran from October 8 to November 9, a little over a month.",
+    "talk": "The same group runs this food drive every single year. Why might doing something every year matter more than doing it once? Give a reason."
+   }
+  ],
+  "dot": [
+   {
+    "id": "cygnus",
+    "section": "Space",
+    "page": 1,
+    "headline": "A Space Truck Full of Boxes",
+    "deck": "",
+    "body": [
+     "A space truck is on its way to the space station.",
+     "It is called Cygnus. It is packed with boxes. The boxes hold food, tools, and science kits.",
+     "All of it weighs about 11,000 pounds. That is heavier than two cars.",
+     "A rocket lifts it up from Florida. The launch is set for Sunday morning. Bad weather could push it to Monday.",
+     "Cygnus cannot park by itself. Two astronauts use a long robot arm. They reach out, grab the ship, and hold it still.",
+     "The ship has a name, the way a boat does. It is named for an astronaut named Jim Lovell."
+    ],
+    "fact": "",
+    "talk": "If you could send one thing up to the astronauts, what would you send? Tell why you picked it."
+   },
+   {
+    "id": "parade",
+    "section": "Nation",
+    "page": 2,
+    "headline": "The Parade Moved to a New Day",
+    "deck": "",
+    "body": [
+     "The Macy's parade is a hundred years old.",
+     "It always happens on Thanksgiving Day. This year it did not.",
+     "A big storm was headed for New York. The wind was going to be very strong.",
+     "New York has a rule about the giant balloons. If the wind is too strong, they stay down.",
+     "The balloons are huge and full of gas. Strong wind can pull them out of people's hands.",
+     "Workers had already started filling them up. Then the city made the call. They had to let the gas back out.",
+     "So the parade waited two days. It happened on Saturday morning instead.",
+     "In a hundred years, that had never happened before."
+    ],
+    "fact": "",
+    "talk": "The parade had to move to a different day. Tell about a time weather changed your plans. What did you do instead?"
+   },
+   {
+    "id": "starmind",
+    "section": "Tech",
+    "page": 2,
+    "headline": "Computers in Space?",
+    "deck": "",
+    "body": [
+     "A company called SpaceX has a big idea.",
+     "It wants to put computers up in space.",
+     "Right now computers sit in huge buildings. The buildings are packed with machines.",
+     "Those machines get very hot. They use a lot of power too.",
+     "Space is cold. The sun shines all the time up there.",
+     "So SpaceX asked the government for permission.",
+     "This week the government said yes.",
+     "But nothing goes up soon. The first one is due by 2033.",
+     "Some people do not like the plan. They say space is getting too crowded.",
+     "Sky watchers worry as well. Bright satellites can block their view of the stars."
+    ],
+    "fact": "",
+    "talk": "Some people say space is getting too crowded. What do you think belongs up there, and what should stay down here? Tell why."
+   },
+   {
+    "id": "game",
+    "section": "Sports",
+    "page": 3,
+    "headline": "Ohio State 45, Michigan 0",
+    "deck": "",
+    "body": [
+     "Ohio State played Michigan on Saturday afternoon.",
+     "Ohio State won the game 45 to 0.",
+     "Michigan never scored at all. The team did not get one point.",
+     "These two schools have played since 1897. That is a very long time.",
+     "Fans do not even use both names. They just call it The Game.",
+     "One player scored three times by himself. His name is Jeremiah Smith.",
+     "Ohio State had not shut Michigan out since 1962.",
+     "Michigan has still won more of these games over the years.",
+     "Three touchdowns in one game is a lot. He also set a record for the whole season.",
+     "The two teams will meet again next November."
+    ],
+    "fact": "",
+    "talk": "The score was 45 to 0. Is a game like that fun to watch? Tell why or why not."
+   },
+   {
+    "id": "armadillo",
+    "section": "Animals",
+    "page": 3,
+    "headline": "Meet Rook, the Baby Armadillo",
+    "deck": "",
+    "body": [
+     "The Oregon Zoo has a brand new baby.",
+     "The baby is an armadillo. Its name is Rook.",
+     "Rook was born way back in late September.",
+     "The zoo waited a while to tell people. They shared the news last week.",
+     "Rook's parents are named Max and Toby.",
+     "Baby armadillos stay out of sight at first. The keepers gave them quiet time.",
+     "Rook is a three-banded armadillo. That kind can roll into a tight ball.",
+     "The shell closes over the top like a lid.",
+     "Most armadillos cannot do that. They run away or dig instead."
+    ],
+    "fact": "",
+    "talk": "An armadillo rolls into a ball to stay safe. What is something that helps you feel safe? Tell why."
+   },
+   {
+    "id": "escapade",
+    "section": "Space",
+    "page": 4,
+    "headline": "One Last Picture of Home",
+    "deck": "",
+    "body": [
+     "NASA has two small spaceships flying together.",
+     "Their names are Blue and Gold.",
+     "This month both ships flew close to Earth. Then they took pictures of it.",
+     "The pictures are a kind of goodbye. Both ships are headed for Mars.",
+     "Each ship fired its engine for nine minutes. Earth's pull gave them a push too.",
+     "NASA had never started a Mars trip this way.",
+     "Blue went past Earth on November 7. Gold went past two days later.",
+     "The trip takes about ten months. They get to Mars in 2027."
+    ],
+    "fact": "",
+    "talk": "The ships took one last picture of Earth. If you were going away for a long time, what would you take a picture of? Tell why."
+   },
+   {
+    "id": "rhinos",
+    "section": "Animals",
+    "page": 4,
+    "headline": "Two Baby Rhinos in One Week",
+    "deck": "",
+    "body": [
+     "Two baby rhinos were born in Ohio.",
+     "They arrived just two days apart.",
+     "A boy was born on November 12. A girl came on November 14.",
+     "They live at a place called The Wilds.",
+     "It is not a normal zoo. The animals walk on big open fields.",
+     "That is closer to how a real herd lives.",
+     "These are southern white rhinos. They are huge animals.",
+     "Rhinos almost died out long ago. People worked for years to save them."
+    ],
+    "fact": "",
+    "talk": "The baby rhinos live on wide open fields instead of in a pen. Why might that be better for them? Tell why."
+   },
+   {
+    "id": "fooddrive",
+    "section": "Kids Making News",
+    "page": 5,
+    "headline": "Ninth Graders Fill a Food Pantry",
+    "deck": "",
+    "body": [
+     "Some ninth graders collected a lot of food.",
+     "They go to school in Massapequa. That town is right here on Long Island.",
+     "The students worked at it for a whole month.",
+     "They started in October. They finished in November.",
+     "They collected hundreds of cans and boxes.",
+     "There were cans of beans and corn. There were boxes of pasta too.",
+     "All of it went to a food pantry nearby.",
+     "A food pantry gives food to families. The families come and pick it up.",
+     "Pantries get very busy near the holidays.",
+     "The same students do this every single year."
+    ],
+    "fact": "",
+    "talk": "These students collected food for other families. What is one kind thing you could do for someone near you? Tell why you picked it."
+   }
+  ]
+ }
+}

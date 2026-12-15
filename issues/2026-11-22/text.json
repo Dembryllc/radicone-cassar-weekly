@@ -1,0 +1,275 @@
+{
+ "date": "Sunday, November 22, 2026",
+ "editions": {
+  "star": [
+   {
+    "id": "supermoon",
+    "section": "Sky Watch",
+    "page": 1,
+    "headline": "A Supermoon Tuesday, and Four Planets Before Breakfast",
+    "deck": "The full Beaver Moon arrives Tuesday morning and will look full for three nights running.",
+    "body": [
+     "The November full moon is called the Beaver Moon. It turns full on Tuesday at 9:53 in the morning. That happens in daylight here, so the nights on either side are best. Monday, Tuesday and Wednesday will all look full.",
+     "This one is a supermoon. The moon's path around Earth is not a circle. A supermoon happens when the moon is full while it is near the close end of that path.",
+     "It makes the moon about 6 percent wider and 13 percent brighter. Almost nobody can see the difference without a camera.",
+     "The better show may be the morning sky. Before sunrise this week you can find Jupiter, Mars, Venus and Mercury at once. Mercury is having one of its best mornings of the year. You need no telescope at all."
+    ],
+    "fact": "The moon's orbit is not a circle, so its distance from Earth changes by about 30,000 miles over the course of a month.",
+    "talk": "A supermoon is only a few percent bigger than an ordinary full moon, yet it gets a special name and a lot of attention. Why do you think people make a big deal of it?"
+   },
+   {
+    "id": "hera",
+    "section": "Space",
+    "page": 2,
+    "headline": "Four Years On, a Spacecraft Arrives to Inspect Our Handiwork",
+    "deck": "Hera has reached the little asteroid that NASA crashed into on purpose in 2022.",
+    "body": [
+     "In 2022, NASA tried something no one had ever done before. It flew a spacecraft into a small space rock on purpose. The crash was meant to change where that rock was going. It worked, and the little rock now circles its partner on a shorter path than it did before. People had moved another world for the first time.",
+     "This week a European spacecraft named Hera reached those same two rocks to study what we left behind. Hera will measure the crater it finds and weigh the smaller rock.",
+     "That second job matters more than it sounds, because a push only works if you already know the weight. Without that number, the crash is just a trick that happened to work once.",
+     "Neither rock is a danger to Earth. The pair were picked as a practice target, so that scientists could learn the method before anyone truly needs it."
+    ],
+    "fact": "The smaller asteroid, Dimorphos, now circles its larger partner on a shorter path than it did before DART hit it.",
+    "talk": "Scientists practiced moving an asteroid before any asteroid was headed our way. Is it worth getting ready for something that may never happen? Give a reason."
+   },
+   {
+    "id": "stones",
+    "section": "Science",
+    "page": 2,
+    "headline": "Half a Million Years Ago, Somebody Kept the Pretty Rocks",
+    "deck": "Odd stones found at an Israeli site were not tools. Scientists think they were kept on purpose.",
+    "body": [
+     "At a site in Israel, researchers have been puzzling over a pile of stones that make no practical sense. They are not sharpened, and they show no sign of being used to cut or pound anything. By the usual standards of the Stone Age, they are useless.",
+     "What they are is odd looking. Some have strange shapes, some are worn through with holes, and all of them would have stood out from the plain rock lying nearby.",
+     "Someone noticed that about 500,000 years ago, picked the stones up, and carried them home.",
+     "The researchers think the stones may have been a way of marking things as different from one another. It is also possible that whoever gathered them simply found them beautiful.",
+     "Either way, the habit is familiar. Long before writing or farming, somebody was keeping things because they seemed worth keeping."
+    ],
+    "fact": "The stones are roughly 500,000 years old, which is about ten times older than the oldest known cave paintings.",
+    "talk": "The scientists cannot tell whether these stones meant something or were simply liked. How would you try to find out? What evidence would help?"
+   },
+   {
+    "id": "parade",
+    "section": "Nation",
+    "page": 3,
+    "headline": "A Hundred Years of Giant Balloons Over Manhattan",
+    "deck": "Thursday's Macy's Thanksgiving Day Parade is the 100th, and several new balloons join the lineup.",
+    "body": [
+     "On Thursday morning, giant balloons will float through the streets of Manhattan for the 100th Macy's Thanksgiving Day Parade. The first one was held in 1924. Store workers marched through the city with borrowed zoo animals and no balloons at all.",
+     "The balloons arrived a few years later, and they quickly became the reason people showed up.",
+     "Several new ones join the line this year, including Bluey, Hello Kitty, and a Sorcerer's Apprentice Mickey Mouse. Snoopy's friends Joe Cool and Woodstock are new as well. They fly alongside old favorites that have been in the parade for decades.",
+     "Walking a balloon down the route is harder than it looks. Each one needs dozens of handlers, and a strong wind can ground the whole fleet, as it has in past years.",
+     "Most of the audience has never been anywhere near New York. The parade is broadcast across the country. That is how nearly everyone has always watched it."
+    ],
+    "fact": "The 1924 parade had no balloons at all. It had animals borrowed from the Central Park Zoo.",
+    "talk": "The parade has happened for a hundred years, and many families watch it every single year. What makes something become a tradition? Give a reason."
+   },
+   {
+    "id": "otter",
+    "section": "Animals",
+    "page": 3,
+    "headline": "A New Otter Lands in Santa Barbara",
+    "deck": "Dolly, a six-year-old Asian small-clawed otter, arrived Thursday from a zoo in Florida.",
+    "body": [
+     "The Santa Barbara Zoo has a new resident. Her name is Dolly, and she is a six-year-old Asian small-clawed otter. She traveled across the country from Jacksonville, Florida, and arrived on Thursday.",
+     "She joins Malu-Malu, the male otter already living there. The zoo says there are no plans yet for pups. For now the goal is to see whether the two get along.",
+     "Moves like this are planned on purpose. Zoos share a record of which animals are related. That keeps the animals healthy instead of all being cousins.",
+     "Asian small-clawed otters are the smallest otters on Earth. They are noisy and social. They use more than a dozen different calls to talk to each other."
+    ],
+    "fact": "An adult Asian small-clawed otter weighs only about seven to eleven pounds, roughly the weight of a large house cat.",
+    "talk": "Zoos plan which animals live together and keep records of how they are related. Why might that matter more for animals in a zoo than for animals in the wild?"
+   },
+   {
+    "id": "mercury",
+    "section": "Space",
+    "page": 4,
+    "headline": "After Eight Years and Ten Billion Kilometers, First Light",
+    "deck": "An X-ray telescope bound for Mercury has made its first observations of the sky.",
+    "body": [
+     "A telescope that left Earth in 2018 has finally taken its first look at the sky. It rides on a spacecraft named BepiColombo. That ship is on its way to Mercury. In eight years it has covered about ten billion kilometers.",
+     "Mercury is one of the hardest places to reach. A ship falling toward the sun picks up huge speed. So getting there means years of braking, not speeding up. The ship loops past planets again and again to shed energy.",
+     "The telescope does not collect ordinary light. It picks up X-rays, a kind of energy our eyes cannot see. That is how scientists will learn what Mercury's ground is made of.",
+     "These first pictures are not the real mission. They are the check that the gear survived the trip. It did."
+    ],
+    "fact": "Mercury is the closest planet to the sun, but it is not the hottest. Venus is, because its thick air traps heat.",
+    "talk": "Engineers built this telescope knowing it would sit unused for eight years before anyone found out whether it worked. What would be hard about that job?"
+   },
+   {
+    "id": "taung",
+    "section": "Science",
+    "page": 4,
+    "headline": "A Hundred-Year-Old Fossil Redraws the Family Tree",
+    "deck": "A new study of the Taung Child suggests ancient relatives lumped together as one species may belong on separate branches.",
+    "body": [
+     "The Taung Child has been in museum collections since 1924. A quarry worker in South Africa turned up the small fossil skull. It belonged to a young one who lived roughly three million years ago. Few fossils on Earth have been studied so closely.",
+     "That did not stop it from holding a surprise. A study published this week compared the skull against others in the same group. It concluded that the group may not be a single species at all.",
+     "If the researchers are right, those fossils actually sit on different branches of the family tree. Books have treated them as one kind of ancient relative for decades. The diagram students copy may need to be redrawn.",
+     "It is a reminder that a fossil is not finished when it is found. New methods arrive, somebody looks again, and a hundred-year-old bone has something new to say."
+    ],
+    "fact": "The Taung Child was found in 1924, which makes the fossil's time in museums about a hundred years, and its actual age about three million.",
+    "talk": "The same fossil gave scientists a new answer a hundred years after it was dug up. What does that tell you about how science works?"
+   },
+   {
+    "id": "voyagergold",
+    "section": "Local: New York",
+    "page": 5,
+    "headline": "The Empire State Building Went Gold for Voyager",
+    "deck": "Buildings around the country lit up to mark a milestone for a spacecraft launched in 1977.",
+    "body": [
+     "The lights at the top of the Empire State Building change for holidays, teams and causes. Last week they turned gold, and the reason was a spacecraft. Voyager 1 left Earth in 1977 and is still working today.",
+     "Buildings in other cities joined in. Voyager 1 had reached a distance easier to describe in time than in miles. Its radio signals travel at the speed of light, and they now need about a full day to reach us.",
+     "That means a message sent today would arrive tomorrow, and an answer would take another day to come back. Engineers who want the spacecraft to do something send the order. Then they wait two days to learn whether it worked.",
+     "Voyager 1 is the most distant object people have ever built. Its power supply is slowly fading, and one day it will fall silent, still heading out."
+    ],
+    "fact": "Light travels about 186,000 miles every second, so a one-light-day distance is roughly sixteen billion miles.",
+    "talk": "Voyager 1 is so far away that a message takes a day to reach it. How would it change a conversation if every reply took a day?"
+   }
+  ],
+  "dot": [
+   {
+    "id": "supermoon",
+    "section": "Sky Watch",
+    "page": 1,
+    "headline": "Look Up Tuesday Night for a Big Bright Moon",
+    "deck": "",
+    "body": [
+     "This week the moon puts on a show. It will be full on Tuesday.",
+     "People call it the Beaver Moon. Each full moon has an old name.",
+     "It is also a supermoon. That means the moon is a bit closer to us than it usually is.",
+     "A closer moon looks a little bigger. It looks a little brighter too. But your eyes may not be able to tell.",
+     "The moon will look full for three nights. Monday, Tuesday, and Wednesday are all good.",
+     "There is more to see before school. Look low in the east. Four planets are out there at dawn.",
+     "You do not need a telescope. Just look up."
+    ],
+    "fact": "",
+    "talk": "The moon looks full for about three nights in a row. Which night would you pick to go outside and look, and why?"
+   },
+   {
+    "id": "hera",
+    "section": "Space",
+    "page": 2,
+    "headline": "A Ship Goes Back to See the Dent We Made",
+    "deck": "",
+    "body": [
+     "Four years ago, people did something brand new: we moved a space rock on purpose.",
+     "A small ship called DART flew right into the rock. It hit hard, and the rock changed its path.",
+     "Now a new ship has come to take a look. Its name is Hera, and it arrived there this week.",
+     "Hera will study the dent and find out how much the rock weighs. Then it will send the pictures home.",
+     "Why do all this? One day a space rock might head toward Earth, and we may need to push it away.",
+     "The rock is named Dimorphos, and it circles a bigger rock. Neither one of them can hurt us.",
+     "Scientists want to be ready, just in case. Hera is how they check their own work."
+    ],
+    "fact": "",
+    "talk": "Hera went back to check on a job that was already done. When is it a good idea to go back and check your own work?"
+   },
+   {
+    "id": "stones",
+    "section": "Science",
+    "page": 2,
+    "headline": "The First Collectors Liked Odd Rocks",
+    "deck": "",
+    "body": [
+     "Do you keep things you find? A shell, a rock, a coin?",
+     "People did that a very long time ago. Scientists found rocks at a site in Israel.",
+     "The rocks are about 500,000 years old. That is long before there were towns or farms.",
+     "The odd part is the rocks themselves. They are not tools. You cannot cut with them.",
+     "They are just interesting. Some have strange shapes. Some have holes worn through them.",
+     "Someone picked them up and carried them home. Scientists think the rocks helped people tell things apart.",
+     "Or maybe they just liked them. We may never know for sure."
+    ],
+    "fact": "",
+    "talk": "Do you collect anything? What makes you want to keep a thing instead of leaving it where you found it?"
+   },
+   {
+    "id": "parade",
+    "section": "Nation",
+    "page": 3,
+    "headline": "The Big Parade Turns 100",
+    "deck": "",
+    "body": [
+     "Thursday is Thanksgiving. In New York City, that means a parade.",
+     "This one is special. It is the 100th Macy's Thanksgiving Day Parade.",
+     "The first one was in 1924. Workers at a store marched with animals from the zoo.",
+     "There were no big balloons at first. Those came later, and now they are the best part.",
+     "New balloons join the line this year. Bluey will be there, and so will Hello Kitty.",
+     "Snoopy's friends Joe Cool and Woodstock are new too. A Mickey Mouse balloon joins them.",
+     "The parade starts in the morning. Millions of people watch it at home."
+    ],
+    "fact": "",
+    "talk": "If you could design a balloon for the parade, what would it be? Tell why you picked it."
+   },
+   {
+    "id": "otter",
+    "section": "Animals",
+    "page": 3,
+    "headline": "Meet Dolly, the Zoo's New Otter",
+    "deck": "",
+    "body": [
+     "A zoo in California has a new animal. Her name is Dolly.",
+     "Dolly is an Asian small-clawed otter. She is six years old.",
+     "She flew in from Florida on Thursday. Now she lives at the Santa Barbara Zoo.",
+     "There is already an otter there. His name is Malu-Malu. The zoo hopes they will be friends.",
+     "Zoos trade animals on purpose. A group of zoos works together to plan it.",
+     "They keep track of which animals are related. That way the animals stay healthy.",
+     "Asian small-clawed otters are the smallest otters in the world. A grown one weighs about as much as a big cat."
+    ],
+    "fact": "",
+    "talk": "Dolly moved a long way to a brand new place. What would help a new student feel welcome in your class?"
+   },
+   {
+    "id": "mercury",
+    "section": "Space",
+    "page": 4,
+    "headline": "Eight Years in Space, and It Finally Opened Its Eyes",
+    "deck": "",
+    "body": [
+     "A telescope just took its first look at space. It has been flying for eight years.",
+     "It left Earth in 2018. It is riding on a ship named BepiColombo.",
+     "The ship is going to Mercury. That is the planet closest to the sun.",
+     "Mercury is hard to reach. The sun pulls hard on anything that gets near it.",
+     "So the ship takes the long way. It has flown about ten billion kilometers so far.",
+     "The telescope sees X-rays, not light. Our eyes cannot see X-rays at all.",
+     "Now scientists know it still works. That is a relief after eight years in the dark."
+    ],
+    "fact": "",
+    "talk": "The telescope had to wait eight years before it could do its job. What is something you had to wait a long time for?"
+   },
+   {
+    "id": "taung",
+    "section": "Science",
+    "page": 4,
+    "headline": "A Famous Old Skull Gets a New Look",
+    "deck": "",
+    "body": [
+     "In 1924, a worker in South Africa found a small skull in a quarry.",
+     "It belonged to a young one who lived about three million years ago.",
+     "People named it the Taung Child. It is one of the most famous fossils there is.",
+     "For a long time, scientists put it in a group with other old fossils.",
+     "They thought the whole group was one kind of creature. Now that may be wrong.",
+     "A new study looked closely at the skull. It says the group may be more than one kind.",
+     "If so, the family tree has more branches than we thought. Old bones can still surprise us."
+    ],
+    "fact": "",
+    "talk": "Scientists changed their minds about a fossil they have had for a hundred years. Why is it okay to change your mind when you learn something new?"
+   },
+   {
+    "id": "voyagergold",
+    "section": "Local: New York",
+    "page": 5,
+    "headline": "New York Turned Gold for a Ship in Space",
+    "deck": "",
+    "body": [
+     "The Empire State Building has lights at the top. They change color.",
+     "Last week they turned gold. The gold was for a spacecraft.",
+     "The ship is Voyager 1. It left Earth in 1977. It is still flying.",
+     "Other buildings went gold too, in other cities. It was a sort of birthday party.",
+     "Voyager is so far away that its radio takes a whole day to reach us.",
+     "Light is the fastest thing there is. Voyager is a full day of light away.",
+     "Nothing people built has ever gone farther. And it still calls home."
+    ],
+    "fact": "",
+    "talk": "Cities lit up their buildings for a spacecraft. What is something you think deserves a celebration like that?"
+   }
+  ]
+ }
+}

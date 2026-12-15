@@ -1,0 +1,528 @@
+<meta charset="utf-8">
+<title>The Radicone-Cassar Weekly</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;900&family=Atkinson+Hyperlegible:wght@400;700&family=Oswald:wght@500;700&display=swap">
+<style>
+/* Layout: a newsstand rack. Masthead, a control strip, then the printed pages stacked like sheets on a cool grey table. */
+:root {
+  --table: #e7e9ec;
+  --sheet: #ffffff;
+  --ink: #17191c;
+  --muted: #5a5f66;
+  --rule: #23262a;
+  --accent: #b3261e;
+  --chip: #d9dde2;
+  --font-mast: "UnifrakturMaguntia", "Old English Text MT", serif;
+  --font-head: "Playfair Display", Georgia, serif;
+  --font-body: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --font-label: "Oswald", "Arial Narrow", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --table: #14161a; --sheet: #1e2126; --ink: #ecebe8; --muted: #a3a8af;
+    --rule: #d9d9d6; --accent: #f07a6e; --chip: #2a2e34; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --table: #14161a; --sheet: #1e2126; --ink: #ecebe8; --muted: #a3a8af;
+  --rule: #d9d9d6; --accent: #f07a6e; --chip: #2a2e34; color-scheme: dark;
+}
+body { background: var(--table); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.5; }
+.wrap { max-width: 980px; margin: 0 auto; padding-block: 20px 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 20px; }
+.mast { text-align: center; border-bottom: 4px double var(--rule); padding-bottom: 8px; }
+.mast-line { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-family: var(--font-label); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--rule); padding-bottom: 4px; }
+.mast h1 { font-family: var(--font-mast); font-weight: 400; font-size: clamp(34px, 8vw, 68px); line-height: 1.1; margin: 8px 0 2px; text-wrap: balance; }
+.mast p { margin: 0; font-family: var(--font-label); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.controls { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end; justify-content: space-between; }
+.field { display: grid; gap: 4px; }
+.field > span { font-family: var(--font-label); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+select { font: 16px var(--font-body); color: var(--ink); background: var(--sheet); border: 1.5px solid var(--rule); border-radius: 6px; padding: 8px 10px; max-width: 100%; }
+.toggle { display: inline-flex; border: 1.5px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.toggle button { font: 600 15px var(--font-body); color: var(--ink); background: var(--sheet); border: 0; padding: 9px 14px; cursor: pointer; }
+.toggle button + button { border-left: 1.5px solid var(--rule); }
+.toggle button[aria-pressed="true"] { background: var(--ink); color: var(--sheet); }
+.links { display: flex; flex-wrap: wrap; gap: 8px; }
+.links a { font-family: var(--font-label); font-weight: 500; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); text-decoration: none; border: 1.5px solid var(--rule); border-radius: 6px; padding: 8px 12px; background: var(--sheet); }
+.links a.teacher { border-color: var(--accent); color: var(--accent); }
+a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.lede { background: var(--sheet); border-radius: 8px; padding: 16px 18px; display: grid; gap: 6px; }
+.lede .kicker { font-family: var(--font-label); font-weight: 700; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.lede h2 { font-family: var(--font-head); font-weight: 900; font-size: clamp(24px, 4vw, 34px); line-height: 1.1; margin: 0; text-wrap: balance; }
+.lede ul { margin: 4px 0 0; padding: 0; list-style: none; columns: 2 260px; column-gap: 24px; }
+.lede li { padding: 3px 0; break-inside: avoid; border-bottom: 1px solid var(--chip); font-size: 15px; }
+.pages { display: grid; gap: 22px; }
+.sheet { margin: 0; display: grid; gap: 6px; }
+.sheet img { width: 100%; max-width: 100%; height: auto; display: block; background: #fff; box-shadow: 0 1px 2px rgb(0 0 0 / .12), 0 8px 24px rgb(0 0 0 / .10); }
+.sheet figcaption { font-family: var(--font-label); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); text-align: center; }
+.note { font-size: 14px; color: var(--muted); margin: 0; }
+.empty { background: var(--sheet); border-radius: 8px; padding: 24px; text-align: center; color: var(--muted); }
+.actwrap[hidden] { display: none; }
+.actwrap { position: fixed; inset: 0; z-index: 60; background: var(--table); display: flex; flex-direction: column; }
+.actbar { flex: none; display: flex; gap: 14px; align-items: center; background: var(--sheet); border-bottom: 2px solid var(--rule); padding: 9px max(12px, env(safe-area-inset-left, 0px)); }
+.actbar button { font: 700 16px var(--font-body); color: var(--ink); background: var(--sheet); border: 1.5px solid var(--rule); border-radius: 8px; padding: 9px 14px; cursor: pointer; min-height: 44px; }
+.actbar span { font-family: var(--font-label); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.actwrap iframe { flex: 1; width: 100%; border: 0; background: var(--table); }
+.read-btn { font-family: var(--font-label); font-weight: 700; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: var(--sheet); background: var(--ink); border: 1.5px solid var(--ink); border-radius: 6px; padding: 8px 14px; cursor: pointer; }
+/* Reader: a plain, high-contrast text view. The pages themselves are JPEGs with
+   no text layer, so read aloud speaks this, not what the reader is looking at. */
+.reader[hidden] { display: none; }
+.reader { position: fixed; inset: 0; z-index: 50; background: var(--table); display: flex; flex-direction: column; }
+.reader-bar { flex: none; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between; background: var(--sheet); border-bottom: 2px solid var(--rule); padding: 10px max(12px, env(safe-area-inset-left, 0px)); }
+.rb-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.reader button { font: 700 16px var(--font-body); color: var(--ink); background: var(--sheet); border: 1.5px solid var(--rule); border-radius: 8px; padding: 10px 14px; cursor: pointer; min-height: 44px; }
+.reader button.primary { background: var(--accent); border-color: var(--accent); color: #fff; min-width: 7.5em; }
+.reader button:disabled { opacity: .45; cursor: default; }
+.reader label { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-label); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.reader select { min-height: 44px; }
+.reader-status { flex: none; padding: 6px 16px; font-size: 14px; color: var(--muted); }
+.reader-status.warn { color: var(--accent); font-weight: 700; }
+.reader-body { flex: 1; overflow-y: auto; padding: 4px max(16px, env(safe-area-inset-left, 0px)) 64px; }
+.reader-inner { max-width: 44rem; margin: 0 auto; display: grid; gap: 22px; }
+.r-story { background: var(--sheet); border-radius: 10px; padding: 18px 20px; }
+.r-tag { font-family: var(--font-label); font-weight: 700; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.r-story h3 { font-family: var(--font-head); font-weight: 900; font-size: clamp(21px, 3.4vw, 28px); line-height: 1.15; margin: 2px 0 8px; text-wrap: balance; }
+.r-story p { font-size: 19px; line-height: 1.7; margin: 0 0 .7em; }
+.r-deck { font-family: var(--font-head); font-style: italic; color: var(--muted); }
+.r-fact, .r-talk { border-radius: 8px; padding: 10px 13px; margin-top: 10px; }
+.r-fact { background: var(--chip); }
+.r-talk { background: var(--chip); font-weight: 700; }
+.r-from { font: 700 14px var(--font-body); margin-bottom: 10px; }
+/* Each sentence is its own span so the highlight is exact and tapping one
+   starts from there. Keyboard reachable, because this is assigned work. */
+.s { cursor: pointer; border-radius: 3px; }
+.s:hover { background: var(--chip); }
+.s.on { background: #ffe8a3; color: #17191c; box-shadow: 0 0 0 3px #ffe8a3; }
+@media (prefers-reduced-motion: no-preference) { .s.on { transition: background .12s linear; } }
+</style>
+
+<div class="wrap">
+  <header class="mast">
+    <div class="mast-line"><span id="vol">Vol. 1</span><span>Grade 4 ICT &middot; Current Events Group</span><span id="date"></span></div>
+    <h1>The Radicone-Cassar Weekly</h1>
+    <p>A new issue every Sunday morning</p>
+  </header>
+
+  <div class="controls">
+    <label class="field" for="issue"><span>Issue</span><select id="issue"></select></label>
+    <div class="field"><span>Edition</span>
+      <div class="toggle" role="group" aria-label="Edition">
+        <button type="button" id="ed-star" data-ed="star" aria-pressed="true">&#9733; Star</button>
+        <button type="button" id="ed-dot" data-ed="dot" aria-pressed="false">&#9679; Dot</button>
+      </div>
+    </div>
+    <div class="links">
+      <a id="pdf" href="#" target="_blank" rel="noopener">Printable PDF</a>
+      <a id="teacher" class="teacher" href="#" target="_blank" rel="noopener">Teacher notes</a>
+      <button type="button" id="read" class="read-btn">&#128266; Read aloud</button>
+      <button type="button" id="activities" class="read-btn">&#9999;&#65039; Activities</button>
+    </div>
+  </div>
+  <p class="note">&#9733; Star is written at a 4th&ndash;5th grade level. &#9679; Dot is written at a 2nd grade level. Both editions have the same stories.</p>
+
+  <section class="lede" id="lede">
+    <div class="kicker">In this issue</div>
+    <h2 id="cover"></h2>
+    <ul id="heads"></ul>
+  </section>
+
+  <section class="pages" id="pages" aria-live="polite">
+    <div class="empty">Loading this week's paper&hellip;</div>
+  </section>
+</div>
+
+<div class="actwrap" id="actwrap" hidden role="dialog" aria-modal="true" aria-label="Activities">
+  <div class="actbar">
+    <button type="button" id="act-close">&#8592; Back to the paper</button>
+    <span id="act-title"></span>
+  </div>
+  <iframe id="act-frame" title="Activity pages"></iframe>
+</div>
+
+<div class="reader" id="reader" hidden role="dialog" aria-modal="true" aria-label="Read aloud">
+  <div class="reader-bar">
+    <div class="rb-group">
+      <button type="button" id="r-play" class="primary">&#9654; Play</button>
+      <button type="button" id="r-stop">&#9632; Stop</button>
+      <button type="button" id="r-prev" aria-label="Back one sentence">&#9198;</button>
+      <button type="button" id="r-next" aria-label="Forward one sentence">&#9197;</button>
+    </div>
+    <div class="rb-group">
+      <label for="r-rate">Speed <select id="r-rate"></select></label>
+      <label for="r-voice">Voice <select id="r-voice"></select></label>
+      <button type="button" id="r-close">&#10005; Close</button>
+    </div>
+  </div>
+  <p class="reader-status" id="r-status"></p>
+  <div class="reader-body"><div class="reader-inner" id="r-body"></div></div>
+</div>
+
+<script>
+(function () {
+  var issues = [], current = null, edition = "star";
+  try { edition = localStorage.getItem("rcw-edition") || "star"; } catch (e) {}
+  var $ = function (id) { return document.getElementById(id); };
+
+  function render() {
+    if (!current) return;
+    var ed = current.editions[edition];
+    $("vol").textContent = "Vol. " + current.volume + " · No. " + current.number;
+    $("date").textContent = current.date;
+    $("cover").textContent = current.cover;
+    $("heads").innerHTML = "";
+    current.headlines.slice(1).forEach(function (h) {
+      var li = document.createElement("li"); li.textContent = h; $("heads").appendChild(li);
+    });
+    $("pdf").href = ed.pdf;
+    $("pdf").textContent = "Printable PDF (" + (edition === "star" ? "★" : "●") + ")";
+    // The student site publishes no Teacher Notes, so its entries carry no
+    // "teacher" key and the link must not render at all.
+    if (current.teacher) { $("teacher").href = current.teacher; $("teacher").hidden = false; }
+    else { $("teacher").removeAttribute("href"); $("teacher").hidden = true; }
+    ["star", "dot"].forEach(function (k) { $("ed-" + k).setAttribute("aria-pressed", k === edition ? "true" : "false"); });
+    // Issues built before the fillable pages existed carry no "activities".
+    var act = current.activities && current.activities[edition];
+    $("activities").dataset.src = act || "";
+    $("activities").hidden = !act;
+    var pages = $("pages"); pages.innerHTML = "";
+    ed.pages.forEach(function (src, i) {
+      var f = document.createElement("figure"); f.className = "sheet";
+      var img = document.createElement("img");
+      img.src = src; img.width = 935; img.height = 1210; img.loading = i < 2 ? "eager" : "lazy";
+      img.alt = "Page " + (i + 1) + " of " + current.cover + ", " + (edition === "star" ? "Star" : "Dot") + " edition";
+      var cap = document.createElement("figcaption"); cap.textContent = "Page " + (i + 1) + pageLabel(i);
+      f.appendChild(img); f.appendChild(cap); pages.appendChild(f);
+    });
+  }
+
+  var DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
+  function pageLabel(i) {
+    if (i === 5) return " · The Fun Page";
+    if (i > 5 && i < 10) return " · Puzzles & Games";
+    if (i >= 10 && i < 15) return " · " + DAYS[i - 10];
+    return "";
+  }
+
+  function choose(slug) {
+    current = issues.filter(function (i) { return i.slug === slug; })[0] || issues[0];
+    render();
+  }
+
+  document.querySelectorAll(".toggle button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      edition = b.dataset.ed;
+      try { localStorage.setItem("rcw-edition", edition); } catch (e) {}
+      render();
+      if (!$("reader").hidden) { stop(); openReader(); }
+    });
+  });
+  $("issue").addEventListener("change", function (e) { choose(e.target.value); });
+
+
+  // ---------------- Read aloud ----------------
+  // Ported from Easy Annotate's useReadAloud, which is in production and was
+  // confirmed working on Chromebooks (2026-09-02). The Chrome workarounds here
+  // are the whole reason this isn't three lines of code. Keep every one.
+  var synth = window.speechSynthesis;
+  var chunks = [];   // [{ text, el }] one per sentence, in reading order
+  var at = -1;       // which chunk is being spoken
+  var gen = 0;       // bumped on every stop/restart; stale events check it
+  var playing = false, built = "", voices = [], rate = 1, voiceURI = "", cache = {};
+  try { rate = parseFloat(localStorage.getItem("rcw-rate")) || 1; } catch (e) {}
+  try { voiceURI = localStorage.getItem("rcw-voice") || ""; } catch (e) {}
+
+  function splitIntoChunks(text, maxLen) {
+    maxLen = maxLen || 220;
+    var sentences = text.match(/[^.!?]+[.!?]+["')\]]*\s*|[^.!?]+$/g) || [text];
+    var out = [];
+    sentences.forEach(function (raw) {
+      var sent = raw.trim();
+      if (!sent) return;
+      if (sent.length <= maxLen) {
+        var prev = out[out.length - 1];
+        // Fold a fragment too short to stand alone into the one before it, so
+        // stepping back a sentence never lands on a single word.
+        if (prev && sent.length < 25 && prev.length + sent.length <= maxLen) out[out.length - 1] = prev + " " + sent;
+        else out.push(sent);
+        return;
+      }
+      var rest = sent;
+      while (rest.length > maxLen) {
+        var w = rest.slice(0, maxLen);
+        var cut = Math.max(w.lastIndexOf(", "), w.lastIndexOf("; "));
+        var a = cut > maxLen * 0.5 ? cut + 1 : w.lastIndexOf(" ");
+        var end = a > 0 ? a : maxLen;
+        out.push(rest.slice(0, end).trim());
+        rest = rest.slice(end).trim();
+      }
+      if (rest) out.push(rest);
+    });
+    return out.filter(Boolean);
+  }
+
+  // Web Speech only exposes what the device installed, so the best we can do is
+  // rank the good ones to the top and let the reader override.
+  function scoreVoice(v) {
+    var n = v.name;
+    if (/Neural/i.test(n)) return 6;
+    if (/Microsoft.*Online/i.test(n)) return 5;
+    if (/enhanced/i.test(n) && /Samantha|Karen|Daniel|Moira|Tessa|Fiona/i.test(n)) return 4;
+    if (/enhanced|premium|siri/i.test(n)) return 3;
+    if (/google/i.test(n)) return 2;
+    if (v.lang === "en-US") return 1;
+    return 0;
+  }
+
+  function loadVoices() {
+    var all = (synth.getVoices() || []).filter(function (v) { return /^en/i.test(v.lang); });
+    if (!all.length) return;
+    voices = all.sort(function (a, b) { return scoreVoice(b) - scoreVoice(a); });
+    var sel = $("r-voice");
+    sel.innerHTML = "";
+    voices.forEach(function (v) {
+      var o = document.createElement("option");
+      o.value = v.voiceURI; o.textContent = v.name;
+      sel.appendChild(o);
+    });
+    if (voiceURI && voices.some(function (v) { return v.voiceURI === voiceURI; })) sel.value = voiceURI;
+    else voiceURI = voices[0] ? voices[0].voiceURI : "";
+  }
+  function pickVoice() {
+    for (var i = 0; i < voices.length; i++) if (voices[i].voiceURI === voiceURI) return voices[i];
+    return voices[0] || null;
+  }
+
+  function status(msg, warn) {
+    $("r-status").textContent = msg || "";
+    $("r-status").className = "reader-status" + (warn ? " warn" : "");
+  }
+
+  function highlight(i) {
+    if (chunks[at] && chunks[at].el) chunks[at].el.classList.remove("on");
+    at = i;
+    var c = chunks[i];
+    if (!c || !c.el) return;
+    c.el.classList.add("on");
+    var box = c.el.getBoundingClientRect();
+    if (box.top < 90 || box.bottom > window.innerHeight - 20) {
+      c.el.scrollIntoView({ block: "center", behavior: "smooth" });
+    }
+  }
+
+  function setPlaying(on) {
+    playing = on;
+    $("r-play").innerHTML = on ? "&#10073;&#10073; Pause" : "&#9654; Play";
+  }
+
+  function speakFrom(i, g) {
+    if (g !== gen) return;
+    if (i >= chunks.length) { stop(); status("Finished. Press Play to start again."); return; }
+    highlight(i);
+    var u = new SpeechSynthesisUtterance(chunks[i].text);
+    var v = pickVoice();
+    if (v) { u.voice = v; u.lang = v.lang; }
+    u.rate = rate; u.pitch = 1; u.volume = 1;
+    u.onstart = function () { if (g === gen) { setPlaying(true); status(""); } };
+    u.onend = function () { if (g === gen) speakFrom(i + 1, g); };
+    u.onerror = function (e) {
+      if (g !== gen) return;
+      // Chrome reports a cancel as 'interrupted'. That is a normal stop.
+      if (e.error === "interrupted" || e.error === "canceled") return;
+      setPlaying(false); status("Read aloud stopped.", true);
+    };
+    // Chrome stalls if synthesis is left paused; resume() first is the fix.
+    synth.resume();
+    synth.speak(u);
+  }
+
+  function runFrom(i) {
+    if (!chunks.length) return;
+    gen += 1;
+    var g = gen;
+    synth.cancel();
+    highlight(i);
+    setPlaying(true);
+    status("");
+    if (!voices.length) {
+      // A device with no speech engine never fires voiceschanged, so give it a
+      // moment and then say so rather than sit on "Loading" forever.
+      loadVoices();
+      if (!voices.length) {
+        setTimeout(function () {
+          loadVoices();
+          if (!voices.length) { gen += 1; setPlaying(false); status("This device has no read-aloud voices installed.", true); }
+          else speakFrom(i, g);
+        }, 3000);
+        status("Getting the voice ready…");
+        return;
+      }
+    }
+    // Chrome needs a beat after cancel() before the next speak() takes.
+    setTimeout(function () { speakFrom(i, g); }, 50);
+  }
+
+  function stop() {
+    gen += 1;
+    synth.cancel();
+    setPlaying(false);
+  }
+
+  function seg(parent, cls, text, tag) {
+    if (!text) return;
+    var el = document.createElement(tag || "p");
+    if (cls) el.className = cls;
+    splitIntoChunks(text).forEach(function (t, k) {
+      var sp = document.createElement("span");
+      sp.className = "s"; sp.textContent = t; sp.tabIndex = 0;
+      sp.setAttribute("role", "button");
+      sp.title = "Read from here";
+      var idx = chunks.length;
+      sp.addEventListener("click", function () { runFrom(idx); });
+      sp.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); runFrom(idx); }
+      });
+      chunks.push({ text: t, el: sp });
+      if (k) el.appendChild(document.createTextNode(" "));
+      el.appendChild(sp);
+    });
+    parent.appendChild(el);
+  }
+
+  function buildReader(data) {
+    var stories = data.editions[edition] || [];
+    chunks = []; at = -1;
+    var body = $("r-body");
+    body.innerHTML = "";
+    var intro = document.createElement("p");
+    intro.className = "r-from";
+    intro.textContent = (edition === "star" ? "★ Star edition" : "● Dot edition") +
+      " · " + data.date + " · Tap any sentence to start reading from there.";
+    body.appendChild(intro);
+    stories.forEach(function (st) {
+      var card = document.createElement("article");
+      card.className = "r-story";
+      var tag = document.createElement("div");
+      tag.className = "r-tag";
+      tag.textContent = st.section + " · Page " + st.page;
+      card.appendChild(tag);
+      seg(card, "", st.headline, "h3");
+      seg(card, "r-deck", st.deck);
+      (st.body || []).forEach(function (para) { seg(card, "", para); });
+      seg(card, "r-fact", st.fact ? "Fast Fact. " + st.fact : "");
+      seg(card, "r-talk", st.talk ? "Group Talk. " + st.talk : "");
+      body.appendChild(card);
+    });
+    built = current.slug + "|" + edition;
+    status(chunks.length ? "" : "This issue has no text to read yet.", !chunks.length);
+  }
+
+  function openReader() {
+    if (!current) return;
+    var key = current.slug + "|" + edition;
+    $("reader").hidden = false;
+    document.body.style.overflow = "hidden";
+    $("r-close").focus();
+    if (built === key) return;
+    if (cache[current.slug]) { buildReader(cache[current.slug]); return; }
+    // Issues built before read aloud existed carry no text.json. Say so plainly
+    // rather than showing a failed fetch; rebuilding that issue adds it.
+    if (!current.text) {
+      chunks = []; built = key; $("r-body").innerHTML = "";
+      status("This issue was made before Read aloud. Open a newer issue, or use the printable PDF.", true);
+      return;
+    }
+    status("Loading the words…");
+    $("r-body").innerHTML = "";
+    chunks = [];
+    fetch(current.text).then(function (r) { return r.json(); }).then(function (d) {
+      cache[current.slug] = d; buildReader(d);
+    }).catch(function () {
+      status("The words for this issue could not load. The printable PDF still works.", true);
+    });
+  }
+
+  function closeReader() {
+    stop();
+    $("reader").hidden = true;
+    document.body.style.overflow = "";
+    $("read").focus();
+  }
+
+  function openActivities() {
+    var src = $("activities").dataset.src;
+    if (!src) return;
+    $("act-title").textContent = (edition === "star" ? "\u2605 Star" : "\u25cf Dot") +
+      " \u00b7 " + (current ? current.date : "");
+    $("act-frame").src = src;
+    $("actwrap").hidden = false;
+    document.body.style.overflow = "hidden";
+    $("act-close").focus();
+  }
+  function closeActivities() {
+    $("actwrap").hidden = true;
+    $("act-frame").removeAttribute("src");
+    document.body.style.overflow = "";
+    $("activities").focus();
+  }
+
+  (function wire() {
+    $("activities").addEventListener("click", openActivities);
+    $("act-close").addEventListener("click", closeActivities);
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !$("actwrap").hidden) closeActivities();
+    });
+    [[0.6, "Slower"], [0.8, "Slow"], [1, "Normal"], [1.2, "Fast"], [1.5, "Faster"]].forEach(function (o) {
+      var op = document.createElement("option");
+      op.value = String(o[0]); op.textContent = o[1];
+      $("r-rate").appendChild(op);
+    });
+    $("r-rate").value = String(rate);
+
+    $("read").addEventListener("click", openReader);
+    $("r-close").addEventListener("click", closeReader);
+    $("r-play").addEventListener("click", function () {
+      if (playing) { stop(); status("Paused. Press Play to carry on."); }
+      else runFrom(at >= 0 ? at : 0);
+    });
+    $("r-stop").addEventListener("click", function () { stop(); highlight(0); at = 0; status(""); });
+    $("r-prev").addEventListener("click", function () { runFrom(Math.max(0, (at < 0 ? 0 : at) - 1)); });
+    $("r-next").addEventListener("click", function () { runFrom(Math.min(chunks.length - 1, (at < 0 ? -1 : at) + 1)); });
+    // Rate and voice cannot change on a live utterance, so restart the current
+    // sentence. Doing it here, on the change, keeps it user-initiated.
+    $("r-rate").addEventListener("change", function (e) {
+      rate = parseFloat(e.target.value) || 1;
+      try { localStorage.setItem("rcw-rate", String(rate)); } catch (x) {}
+      if (playing) runFrom(at < 0 ? 0 : at);
+    });
+    $("r-voice").addEventListener("change", function (e) {
+      voiceURI = e.target.value;
+      try { localStorage.setItem("rcw-voice", voiceURI); } catch (x) {}
+      if (playing) runFrom(at < 0 ? 0 : at);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !$("reader").hidden) closeReader();
+    });
+    if (synth) {
+      loadVoices();
+      synth.addEventListener("voiceschanged", loadVoices);
+    } else {
+      $("read").disabled = true;
+      $("read").title = "This browser has no read-aloud support.";
+    }
+    window.addEventListener("beforeunload", function () { synth && synth.cancel(); });
+  })();
+
+  fetch("issues.json").then(function (r) { return r.json(); }).then(function (data) {
+    issues = data;
+    issues.forEach(function (i) {
+      var o = document.createElement("option");
+      o.value = i.slug; o.textContent = i.date + (i.label ? " · " + i.label : "");
+      $("issue").appendChild(o);
+    });
+    choose(issues[0] && issues[0].slug);
+  }).catch(function () {
+    $("pages").innerHTML = '<div class="empty">The paper could not load. Refresh the page to try again.</div>';
+  });
+})();
+</script>

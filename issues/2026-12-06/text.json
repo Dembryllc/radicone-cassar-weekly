@@ -1,0 +1,265 @@
+{
+ "date": "Sunday, December 6, 2026",
+ "editions": {
+  "star": [
+   {
+    "id": "roman",
+    "section": "Space",
+    "page": 1,
+    "headline": "A New Space Telescope Shows Its First Pictures on Monday",
+    "deck": "NASA will reveal the first images from the Nancy Grace Roman Space Telescope on Monday afternoon.",
+    "body": [
+     "NASA will share the first pictures from its newest space telescope on Monday afternoon. The Nancy Grace Roman Space Telescope has been getting ready in space since it launched earlier this year. Engineers spent months testing its camera. Monday's pictures are the first ones meant for everyone to see.",
+     "NASA will show them at 3:30 in the afternoon, Eastern time. The reveal happens during a large science meeting in San Francisco. The pictures go up on the Roman website at the same time.",
+     "Roman's special talent is how much sky it can catch at once. A single Roman picture covers a wide stretch of space. That lets scientists study thousands of stars in one shot.",
+     "The telescope is named for Nancy Grace Roman. She became the first chief astronomer at NASA in 1961. She pushed so hard for a big telescope in space that people call her the mother of Hubble."
+    ],
+    "fact": "Nancy Grace Roman started work as NASA's first chief astronomer in 1961, when very few women led science teams.",
+    "talk": "Roman can photograph a huge piece of sky at one time. Why might that be more useful to scientists than one close-up picture? Give a reason."
+   },
+   {
+    "id": "dino",
+    "section": "Science",
+    "page": 2,
+    "headline": "Scientists Name a New Dinosaur After a Dragon",
+    "deck": "Bones dug up in Canada in 2010 turned out to belong to a tyrannosaur nobody had named.",
+    "body": [
+     "A dinosaur dug out of the ground in Canada sixteen years ago has finally been given a name, and the name comes from a story. Scientists call it Tromerosaurus solumons. The second word is built from Latin words meaning lonely and mountain.",
+     "It points to the Lonely Mountain, the home of the dragon Smaug in The Hobbit. The bones came out of Dinosaur Provincial Park in Alberta in 2010. At first, researchers believed they belonged to a tyrannosaur that was already known.",
+     "Only when they studied the skull did they see that it was different. This dinosaur had small horns near its eyes. It also mixes features from two other tyrannosaur groups, which helps explain how the family that led to T.",
+     "rex changed over time. It lived about 76 million years ago and grew to roughly 25 feet long. Its bones show many healed injuries, so it probably fought often."
+    ],
+    "fact": "The bones sat in a collection for sixteen years before anyone realized they belonged to a species with no name.",
+    "talk": "Scientists changed their minds after looking at the skull more carefully. Why is it important for scientists to be willing to change their minds? Give a reason."
+   },
+   {
+    "id": "giraffe",
+    "section": "Animals",
+    "page": 2,
+    "headline": "A Giraffe Is Born Almost Six Feet Tall",
+    "deck": "A Masai giraffe calf at a Florida zoo stood on her own about an hour after she was born.",
+    "body": [
+     "A giraffe calf born Thursday morning at Brevard Zoo in Florida arrived almost six feet tall. That is taller than most adults, and for a giraffe it is normal. A calf drops several feet to the ground when it is born.",
+     "Its long legs have to hold it up almost right away. This one was standing about an hour later. The calf is a female Masai giraffe.",
+     "Her mother, Tisa, is a first-time parent. The birth happened around nine in the morning in a barn away from visitors, which gives the two of them quiet time together. Keepers say both are healthy.",
+     "She is the second giraffe born at this zoo during 2026. The zoo has not said when she will go outside where people can see her. Masai giraffes are endangered in the wild, so every birth matters for the species."
+    ],
+    "fact": "A giraffe calf can be six feet tall the day it is born. A grown Masai giraffe can stand more than sixteen feet tall.",
+    "talk": "Why might a zoo keep a newborn animal away from visitors for a while? Give a reason."
+   },
+   {
+    "id": "ankylo",
+    "section": "Nation",
+    "page": 3,
+    "headline": "One of Only Four Ankylosaurus Skulls Goes to the Smithsonian",
+    "deck": "Skulls are the hard part to find. The Smithsonian just received one of the best ones in the world.",
+    "body": [
+     "The Smithsonian's National Museum of Natural History was given a rare dinosaur skull this week. It belonged to an Ankylosaurus, a plant eater built like a tank. Bony plates covered its back, and a heavy club sat at the end of its tail. Skulls are the hard part to find.",
+     "Counting partial ones, scientists know of only four. This new one is among the most complete. Fossil hunters dug it out of the Hell Creek rocks in Montana in 2024.",
+     "They found other bones and pieces of armor with it. Two donors bought the fossil and gave it to the museum. It now belongs to the public.",
+     "Researchers plan to scan the skull and build a model of it on a computer. That lets them study the inside without ever cutting it open. The skull goes on view in the museum's FossiLab from December 18 through January 3."
+    ],
+    "fact": "Ankylosaurus lived about 67 million years ago, near the very end of the age of dinosaurs.",
+    "talk": "Two people bought this fossil and then gave it to a museum so everyone could see it. Why might that matter more than keeping it at home? Give a reason."
+   },
+   {
+    "id": "football",
+    "section": "Sports",
+    "page": 3,
+    "headline": "A Kick as Time Expired Wins a Championship",
+    "deck": "Jacksonville State won the Conference USA title on a 37-yard field goal as the clock hit zero.",
+    "body": [
+     "Saturday was championship day in college football, and the wildest finish came in Conference USA. Jacksonville State and Liberty were tied 17-17 with the clock running out. Jacksonville State lined up for a 37-yard field goal.",
+     "The kick went through as time expired. The final score was 20-17, an upset over a ranked team. Other leagues crowned champions too.",
+     "Georgia beat Texas 34-17 in the Southeastern Conference. Indiana won the Big Ten for the second year in a row, 31-21. Wake Forest scored the last ten points to beat Miami 34-31.",
+     "That gave Wake Forest the Atlantic Coast Conference title, only its third ever. The College Football Playoff picks its teams on Sunday. Several of these winners spent Saturday night waiting to learn where they play next."
+    ],
+    "fact": "A field goal is worth three points. This one traveled 37 yards, which is about as long as three school buses parked in a row.",
+    "talk": "Why might a team practice the same kick hundreds of times? Give a reason."
+   },
+   {
+    "id": "clipper",
+    "section": "Space",
+    "page": 4,
+    "headline": "A Spacecraft Uses Earth as a Slingshot",
+    "deck": "Europa Clipper borrowed a push from Earth's gravity on Thursday afternoon on its way to Jupiter.",
+    "body": [
+     "NASA's Europa Clipper passed close to Earth on Thursday afternoon. It flew about two thousand miles above the Atlantic Ocean, but it was not coming home. The spacecraft used Earth's gravity as a slingshot.",
+     "When a ship swings past a planet, it can borrow a little of that planet's motion. It leaves going faster than it arrived. Engineers call this a gravity assist, and it saves a huge amount of fuel.",
+     "The flyby was also a test. All eleven of Clipper's tools were switched on. Earth's magnetic field gave the team a rare chance to check one of them.",
+     "Clipper reaches Jupiter in 2030, where its target is Europa, a moon wrapped in ice. Scientists believe a salty ocean lies underneath. That makes Europa one of the best places to look for life beyond Earth."
+    ],
+    "fact": "Europa Clipper will never land. It will swoop past Europa dozens of times, taking pictures and measurements on every pass.",
+    "talk": "Scientists tested an instrument near Earth before using it far away. Why is it useful to test something where you already know the answer? Give a reason."
+   },
+   {
+    "id": "geminids",
+    "section": "Sky Watch",
+    "page": 4,
+    "headline": "The Best Meteor Shower of the Year Peaks Next Sunday",
+    "deck": "The Geminids peak the night of December 13, and all you need is a dark sky and some patience.",
+    "body": [
+     "The Geminid meteor shower peaks next Sunday night into Monday morning. Many astronomers call it the best shower of the year. You do not need a telescope or an app. You need a spot away from streetlights and something warm to wear.",
+     "You also need about twenty minutes for your eyes to adjust. Then you look up and wait. Most meteor showers happen when Earth passes through dust left by a comet.",
+     "The Geminids are unusual. Their dust comes from an object called Phaethon, which acts more like an asteroid. The specks are mostly the size of a grain of sand.",
+     "They hit the air so fast that they heat up and glow. That streak is what you see. The meteor itself burns away long before it could reach the ground."
+    ],
+    "fact": "Geminid meteors hit the air at about 22 miles per second. That speed is why a grain of sand can make a bright streak.",
+    "talk": "Your eyes need time in the dark before you can see meteors. What else gets easier if you give it time? Give a reason."
+   },
+   {
+    "id": "kids",
+    "section": "Kids Making News",
+    "page": 5,
+    "headline": "Fourth Graders Spend a Month Helping a Classmate",
+    "deck": "Students at an Ohio elementary school raised money and taught their school what epilepsy actually is.",
+    "body": [
+     "A group of fourth graders in Upper Arlington, Ohio, decided a classmate should not face a hard year alone. So they made things and sold them. Two students ran a lemonade stand.",
+     "Others hand-made necklaces and hair ties covered in buckeyes, the nut from Ohio's state tree. They sold them at an event they named the Buckeye Bonanza. They did it during November, which is Epilepsy Awareness Month.",
+     "Part of the point was to get the school talking about what epilepsy really is. Epilepsy affects the electrical signals in a person's brain and can cause seizures. Millions of people live with it, including plenty of kids.",
+     "The class is not finished either. They are also raising money for children being treated for cancer."
+    ],
+    "fact": "The buckeye is the state tree of Ohio. People say the nut looks like the eye of a deer, which is how it got its name.",
+    "talk": "These students wanted to raise money and also teach people about epilepsy. Why might the teaching part matter as much as the money? Give a reason."
+   }
+  ],
+  "dot": [
+   {
+    "id": "roman",
+    "section": "Space",
+    "page": 1,
+    "headline": "A New Space Telescope Shows Its First Pictures",
+    "deck": "",
+    "body": [
+     "NASA has a new space telescope. It is called the Nancy Grace Roman Space Telescope. On Monday, NASA will show its first pictures.",
+     "Anyone can watch online at 3:30 in the afternoon. The telescope went up into space earlier this year.",
+     "Since then, workers have been testing it. They checked every part to be sure it works.",
+     "Now it is ready to show what it can see. Roman takes very wide pictures of space.",
+     "One picture can hold a huge piece of sky. That helps scientists study many stars at once.",
+     "The telescope is named for Nancy Grace Roman. She was the first chief astronomer at NASA."
+    ],
+    "fact": "",
+    "talk": "If you could point a space telescope at anything at all, what would you look at first? Tell why."
+   },
+   {
+    "id": "dino",
+    "section": "Science",
+    "page": 2,
+    "headline": "A New Dinosaur Is Named After a Dragon",
+    "deck": "",
+    "body": [
+     "Scientists have named a new kind of dinosaur. It was a cousin of Tyrannosaurus rex.",
+     "Its bones were dug up in Canada in 2010. For years, people thought the bones came from a dinosaur we already knew.",
+     "Then scientists looked closely at the skull. It was not like any other skull.",
+     "It had small horns near the eyes. So the dinosaur got a brand new name.",
+     "The name points to the Lonely Mountain. That is where the dragon Smaug lived in a famous book.",
+     "The dinosaur lived about 76 million years ago. It was about 25 feet long."
+    ],
+    "fact": "",
+    "talk": "The dinosaur was named after a dragon from a story. What would you name a new dinosaur, and why?"
+   },
+   {
+    "id": "giraffe",
+    "section": "Animals",
+    "page": 2,
+    "headline": "A Baby Giraffe Is Born Almost Six Feet Tall",
+    "deck": "",
+    "body": [
+     "A baby giraffe was born in Florida on Thursday. She was born at a zoo in the morning. The baby is a girl.",
+     "She is almost six feet tall already. That is taller than most grown-ups.",
+     "Baby giraffes are born very tall. Their legs are long from the first day.",
+     "About an hour after she was born, she stood up. Soon she could walk around the barn.",
+     "Her mother is named Tisa. This is Tisa's first baby.",
+     "The zoo says both are doing well. Visitors will get to see her later."
+    ],
+    "fact": "",
+    "talk": "The baby giraffe could stand up after one hour. What is something you learned to do that took you a long time? Tell about it."
+   },
+   {
+    "id": "ankylo",
+    "section": "Nation",
+    "page": 3,
+    "headline": "A Rare Dinosaur Skull Goes to a Museum",
+    "deck": "",
+    "body": [
+     "Ankylosaurus was a dinosaur with armor. Its back was covered in hard plates.",
+     "Its tail ended in a heavy club. Scientists have found very few of its skulls.",
+     "Only four have ever been found. Now a big museum has one of them.",
+     "Fossil hunters dug it up in Montana in 2024. Two people bought it and gave it to the museum.",
+     "The skull is almost whole, and that is rare. Scientists will scan it to see inside.",
+     "Then the museum will put it out for people to see. It goes on view on December 18."
+    ],
+    "fact": "",
+    "talk": "If you found a dinosaur bone, what would you do with it? Tell why."
+   },
+   {
+    "id": "football",
+    "section": "Sports",
+    "page": 3,
+    "headline": "A Last-Second Kick Wins a Title",
+    "deck": "",
+    "body": [
+     "Saturday was a big day for college football. Teams played to win their league titles.",
+     "One game ended in the best way. Jacksonville State played Liberty.",
+     "The score was tied with almost no time left. A player ran out to kick the ball.",
+     "It sailed through the posts as the clock hit zero. Jacksonville State won, 20 to 17.",
+     "In other games, Georgia beat Texas. Indiana won its league again.",
+     "Wake Forest came back to beat Miami. Now the best teams wait to hear who makes the playoff."
+    ],
+    "fact": "",
+    "talk": "The kicker had one chance with no time left. When have you had to do something important on the first try? Tell about it."
+   },
+   {
+    "id": "clipper",
+    "section": "Space",
+    "page": 4,
+    "headline": "A Spacecraft Swings Past Earth on Its Way to Jupiter",
+    "deck": "",
+    "body": [
+     "A NASA spacecraft flew close to Earth on Thursday. It is called Europa Clipper.",
+     "It did not stop here. It used Earth to get a push.",
+     "When a spacecraft passes a planet, the planet's pull can speed it up. Scientists call this a gravity assist.",
+     "It works like a free push, and it saves fuel. Clipper is on its way to Jupiter.",
+     "It will get there in 2030. Then it will study a moon named Europa.",
+     "Europa is covered in ice. Under the ice there may be an ocean."
+    ],
+    "fact": "",
+    "talk": "Clipper got a push from Earth instead of burning more fuel. When have you found a smarter way to do something hard? Tell about it."
+   },
+   {
+    "id": "geminids",
+    "section": "Sky Watch",
+    "page": 4,
+    "headline": "The Best Meteor Shower of the Year Is Almost Here",
+    "deck": "",
+    "body": [
+     "Next weekend brings a meteor shower. It is called the Geminids. It comes back every December.",
+     "Many people say it is the best one. The best night is Sunday, December 13.",
+     "Look up late that night or early the next day. You do not need a telescope at all.",
+     "You need a dark sky and warm clothes. Let your eyes get used to the dark.",
+     "That takes about twenty minutes. Then look up and be patient.",
+     "Meteors are tiny bits of space rock. They burn up high above you."
+    ],
+    "fact": "",
+    "talk": "Watching for meteors takes patience. What is something you have to wait for? Tell how you wait."
+   },
+   {
+    "id": "kids",
+    "section": "Kids Making News",
+    "page": 5,
+    "headline": "Fourth Graders Raise Money for a Classmate",
+    "deck": "",
+    "body": [
+     "Fourth graders in Ohio had an idea. They wanted to help a classmate.",
+     "So they got to work. Two of them set up a lemonade stand.",
+     "Others made necklaces and hair ties by hand. They used buckeyes, a nut from an Ohio tree.",
+     "Then they sold what they made. They called their sale the Buckeye Bonanza.",
+     "They did all this during November. November is Epilepsy Awareness Month.",
+     "The students wanted people to learn about it. They are raising money for sick kids too."
+    ],
+    "fact": "",
+    "talk": "These students made things to sell to help a friend. What could our class make to help someone? Tell your idea."
+   }
+  ]
+ }
+}

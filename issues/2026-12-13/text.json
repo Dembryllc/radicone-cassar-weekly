@@ -1,0 +1,265 @@
+{
+ "date": "Sunday, December 13, 2026",
+ "editions": {
+  "star": [
+   {
+    "id": "roman",
+    "section": "Space",
+    "page": 1,
+    "headline": "A New Telescope Sends Home Its First Pictures",
+    "deck": "NASA revealed the first images from the Nancy Grace Roman Space Telescope, including a fresh view of the Orion Nebula.",
+    "body": [
+     "NASA revealed the first images from its newest space telescope on December 7. The telescope is named for Nancy Grace Roman, who was NASA's first chief astronomer.",
+     "Roman pushed for telescopes that could see above Earth's clouds and dusty air. On December 12, NASA released a new view of the Orion Nebula. A nebula is an enormous cloud of gas and dust floating in space.",
+     "New stars form inside these clouds. The Orion Nebula is one of the closest ones to Earth.",
+     "Roman photographs a far wider piece of sky than most telescopes can. That lets it survey millions of stars at one time. The first pictures look sharp and clear, the team said. Scientists expect to use it for many years."
+    ],
+    "fact": "Nancy Grace Roman was hired in 1959 and became the first woman to hold an executive job at NASA.",
+    "talk": "Roman trades a close-up view for a very wide one. When is it better to see a lot a little less clearly?"
+   },
+   {
+    "id": "moon",
+    "section": "Sky Watch",
+    "page": 2,
+    "headline": "The Biggest Full Moon in Almost Nine Years",
+    "deck": "December's Cold Moon will be the closest full moon since January 2018.",
+    "body": [
+     "The last full moon of 2026 rises on the evening of December 23. Many people call it the Cold Moon, or the Long Night Moon.",
+     "It is also a supermoon, which means the moon is unusually close to Earth. The moon travels around Earth on an oval path rather than a circle.",
+     "At the near end of that path it looks larger and brighter. This will be the closest full moon since January 2018.",
+     "Look toward the east shortly after sunset for the best view. The moon appears biggest when it sits near the horizon. No telescope is needed, and binoculars only help a little. Astronomers say the next supermoon will not come until January 2027."
+    ],
+    "fact": "The moon's distance from Earth changes by about 30,000 miles over a single month.",
+    "talk": "A supermoon is only a few percent bigger than an ordinary full moon. Why do you think people still get excited about it?"
+   },
+   {
+    "id": "heisman",
+    "section": "Sports",
+    "page": 2,
+    "headline": "A Pass Catcher Wins Football's Biggest Prize",
+    "deck": "Jeremiah Smith is Ohio State's eighth Heisman winner, tying a record that has stood for years.",
+    "body": [
+     "Ohio State wide receiver Jeremiah Smith won the Heisman Trophy on Saturday night. The award goes each year to the best player in college football.",
+     "Smith is the 92nd winner in the trophy's history. He received 2,341 points and 618 first-place votes. Utah quarterback Devon Dampier finished second with 1,844 points.",
+     "The win is Ohio State's eighth Heisman Trophy, which ties the all-time record. The school's last winner was Troy Smith back in 2006.",
+     "A wide receiver is the player who runs downfield and catches passes. Very few receivers have ever won this award, because voters usually pick quarterbacks. Smith could play another season and try for a second trophy."
+    ],
+    "fact": "Only one player has ever won the Heisman Trophy twice: Archie Griffin, also of Ohio State, in 1974 and 1975.",
+    "talk": "Voters usually choose quarterbacks for this award. Is that fair to the other positions?"
+   },
+   {
+    "id": "scorpion",
+    "section": "Animals",
+    "page": 3,
+    "headline": "A Glowing Scorpion Nobody Had Named",
+    "deck": "Researchers walking Chile's Atacama Desert at night found a species new to science.",
+    "body": [
+     "Scientists have named a new species of scorpion. It lives in northern Chile. It makes its home high on volcanic slopes in the Atacama Desert. The Atacama is one of the driest places on Earth.",
+     "Researchers found the scorpion on surveys after dark. They carried ultraviolet lamps. Scorpions glow under that kind of light. The glow made the small animals easy to spot.",
+     "The scorpion is yellowish. It has dark brown markings on its back and tail. Adults are only about an inch and a half long.",
+     "Scientists compared it with its closest relative, which lives in Bolivia. Small differences in the tail set the two apart. The study came out on December 2."
+    ],
+    "fact": "Nobody knows for certain why scorpions glow. One idea is that it helps them sense moonlight and stay hidden.",
+    "talk": "This scorpion lives in only a few small patches of desert. Why does that make it harder to protect?"
+   },
+   {
+    "id": "snake",
+    "section": "Science",
+    "page": 3,
+    "headline": "A Snake Waited Sixty Years in a Jar",
+    "deck": "A college student spotted it on a museum shelf. DNA proved it had never been named.",
+    "body": [
+     "A snake collected in Mexico in 1965 is a species new to science. It had been sitting in a museum jar for about sixty years.",
+     "An undergraduate student named Nathan Kutok noticed it while cataloging snakes in 2022. Something about its markings did not match any species he knew. Researchers later returned to Mexico and collected more of the snakes.",
+     "Tests showed its DNA differs from its closest relatives by about five percent. That was enough to confirm it as a separate species.",
+     "The snake is a garter snake that lives in cool mountain cloud forests. It was named for Citlaltepetl, the tallest mountain in the region. Scientists say habitat loss is a danger to it."
+    ],
+    "fact": "Citlaltepetl is the Indigenous name for Pico de Orizaba, the highest mountain in Mexico.",
+    "talk": "The student who found it was still in college. What does that tell you about who gets to make discoveries?"
+   },
+   {
+    "id": "solstice",
+    "section": "Science",
+    "page": 4,
+    "headline": "Monday Is the Shortest Day of the Year",
+    "deck": "The winter solstice falls on December 21, and daylight starts growing again the next morning.",
+    "body": [
+     "Monday, December 21, is the winter solstice, the shortest day of the year. It is also the moment winter officially begins in the Northern Hemisphere.",
+     "Earth is tilted about 23 degrees as it travels around the sun. That tilt, not our distance from the sun, is what creates the seasons.",
+     "In December the northern half of the planet leans away from the sun. The sun therefore climbs lower in the sky and sets earlier. We receive fewer hours of daylight than at any other time.",
+     "After the solstice, daylight slowly returns, a minute or two at a time. The coldest weather usually arrives weeks later, because land and ocean cool slowly. That delay is called seasonal lag."
+    ],
+    "fact": "Earth is actually closest to the sun in early January, in the middle of northern winter.",
+    "talk": "If Earth were not tilted at all, what would happen to the seasons?"
+   },
+   {
+    "id": "rubin",
+    "section": "World",
+    "page": 4,
+    "headline": "A Giant New Telescope Opens in Chile",
+    "deck": "The Vera C. Rubin Observatory will photograph the southern sky again and again, looking for what moves.",
+    "body": [
+     "A powerful new telescope opened in Chile on December 11. It stands on a mountaintop above the Atacama Desert. That is the same dry region as our scorpion story.",
+     "The telescope is named for Vera C. Rubin. She was an American astronomer. She studied how galaxies spin. Her work gave strong proof that dark matter is real. Dark matter is stuff we cannot see but can measure.",
+     "The telescope carries the largest digital camera ever built. It will photograph the whole southern sky. Then it will do it again, night after night.",
+     "Scientists will compare those pictures to find what moved. That includes asteroids and exploding stars. It also includes things nobody has spotted yet. Two United States science agencies paid for the work."
+    ],
+    "fact": "Chile's northern deserts hold many of the world's biggest telescopes, because the air there is dry and the skies are dark.",
+    "talk": "Rubin's camera will produce more pictures than people could ever look at. How might scientists search them all?"
+   },
+   {
+    "id": "reindeer",
+    "section": "Kids Making News",
+    "page": 5,
+    "headline": "Students Fill Reindeer Jars With Coins",
+    "deck": "In four days, one elementary school turned loose change into $1,744.67 for local families.",
+    "body": [
+     "Students at John Gregg Elementary School in Ohio raised about $1,745 in four days. The money will buy toys, food, and clothing for families near the school.",
+     "Every classroom kept a jar decorated to look like a reindeer. Students fed their reindeer with coins and bills throughout the week. The fundraiser ran from December 1 through December 4.",
+     "Staff counted the jars each afternoon and announced the top three classrooms. That daily scoreboard turned the drive into a friendly competition.",
+     "The principal said the final total came to $1,744.67. Much of that arrived as loose change rather than dollar bills. The school has run the same fundraiser for several years."
+    ],
+    "fact": "It takes 100 pennies to make one dollar, so $1,744.67 would be 174,467 pennies.",
+    "talk": "The school announced the leading classrooms every day. Did that make the drive better or worse? Why?"
+   }
+  ],
+  "dot": [
+   {
+    "id": "roman",
+    "section": "Space",
+    "page": 1,
+    "headline": "A New Telescope Sends Home Its First Pictures",
+    "deck": "",
+    "body": [
+     "NASA showed the first pictures from a new space telescope. The pictures came out on December 7.",
+     "The telescope is named for Nancy Grace Roman. She was NASA's first chief astronomer.",
+     "One picture shows the Orion Nebula. A nebula is a big cloud of gas and dust.",
+     "New stars are born inside it. The cloud glows in many colors.",
+     "Roman can take in a huge piece of sky at once. It sees much more sky than other telescopes.",
+     "Scientists say the pictures look sharp. They will study the stars for years."
+    ],
+    "fact": "",
+    "talk": "If this telescope could point at anything in space, what would you ask it to look at first?"
+   },
+   {
+    "id": "moon",
+    "section": "Sky Watch",
+    "page": 2,
+    "headline": "The Biggest Full Moon in Almost Nine Years",
+    "deck": "",
+    "body": [
+     "A very big full moon will rise on December 23. People call it the Cold Moon.",
+     "It is also called a supermoon. That means the moon is close to Earth.",
+     "A close moon looks bigger and brighter. This one will be the closest since 2018.",
+     "The moon takes an oval path around Earth. Sometimes it is near us, and sometimes far.",
+     "Look low in the east after sunset. The moon often looks biggest near the ground.",
+     "You do not need a telescope. Your eyes work just fine."
+    ],
+    "fact": "",
+    "talk": "Have you ever seen the moon look huge near the ground? Why do you think that happens?"
+   },
+   {
+    "id": "heisman",
+    "section": "Sports",
+    "page": 2,
+    "headline": "A Pass Catcher Wins Football's Biggest Prize",
+    "deck": "",
+    "body": [
+     "A college football player won a big award. His name is Jeremiah Smith.",
+     "He plays for Ohio State. He catches passes as a wide receiver.",
+     "The award is the Heisman Trophy. It goes to the best college player.",
+     "Smith won it on Saturday night. He is the 92nd player to win.",
+     "Ohio State has now won eight Heisman Trophies. That ties the record.",
+     "The last Ohio State winner was in 2006. Smith could try to win again."
+    ],
+    "fact": "",
+    "talk": "The award goes to one player, but football takes a whole team. Who else helped Smith win it?"
+   },
+   {
+    "id": "scorpion",
+    "section": "Animals",
+    "page": 3,
+    "headline": "A Glowing Scorpion Nobody Had Named",
+    "deck": "",
+    "body": [
+     "Scientists found a new kind of scorpion. It lives in Chile.",
+     "The desert there is very dry. It is called the Atacama Desert.",
+     "The scorpion glows under a special light. The light is called ultraviolet light.",
+     "Scientists hunted for it at night. They used the glow to spot it.",
+     "The scorpion is small and yellow. It has dark brown marks on its back.",
+     "It lives high up on volcano slopes. No one had ever named it before."
+    ],
+    "fact": "",
+    "talk": "Scorpions glow, but scientists are not sure why. What is your best guess?"
+   },
+   {
+    "id": "snake",
+    "section": "Science",
+    "page": 3,
+    "headline": "A Snake Waited Sixty Years in a Jar",
+    "deck": "",
+    "body": [
+     "A snake sat in a jar for sixty years. No one knew what it was.",
+     "It was collected in Mexico in 1965. Then it went into a museum.",
+     "A college student was sorting the jars. He noticed this snake looked odd.",
+     "Scientists tested the snake's DNA. DNA is the code inside living things.",
+     "The tests showed it was a new species. It is a kind of garter snake.",
+     "It lives in cool, wet mountain forests. It is named for a tall mountain."
+    ],
+    "fact": "",
+    "talk": "Museums keep millions of animals in jars. Why is it useful to save them for so long?"
+   },
+   {
+    "id": "solstice",
+    "section": "Science",
+    "page": 4,
+    "headline": "Monday Is the Shortest Day of the Year",
+    "deck": "",
+    "body": [
+     "Monday is the shortest day of the year. It is called the winter solstice.",
+     "The sun will set very early. Night will last a long time.",
+     "Earth is tilted as it goes around the sun. The tilt causes our seasons.",
+     "In winter our half of Earth leans away. So the sun stays low in the sky.",
+     "After Monday the days start getting longer. We gain a little light each day.",
+     "Winter officially begins on the solstice. The coldest weather usually comes later."
+    ],
+    "fact": "",
+    "talk": "The shortest day is not the coldest day. Why do you think the cold arrives later?"
+   },
+   {
+    "id": "rubin",
+    "section": "World",
+    "page": 4,
+    "headline": "A Giant New Telescope Opens in Chile",
+    "deck": "",
+    "body": [
+     "A huge new telescope opened in Chile. It sits on top of a mountain.",
+     "It is named for Vera Rubin. She was an American astronomer.",
+     "She studied how galaxies spin. Her work changed what we know.",
+     "The telescope has a giant camera. It will photograph the whole sky.",
+     "It will do this again and again. Then scientists can see what changed.",
+     "The opening was on December 11. Two science groups built it together."
+    ],
+    "fact": "",
+    "talk": "Why would scientists want to photograph the same sky over and over?"
+   },
+   {
+    "id": "reindeer",
+    "section": "Kids Making News",
+    "page": 5,
+    "headline": "Students Fill Reindeer Jars With Coins",
+    "deck": "",
+    "body": [
+     "Students in Ohio raised money for families. They did it in only four days.",
+     "Each class had a jar. The jars were decorated like reindeer.",
+     "Kids brought in coins and bills. They fed the paper reindeer.",
+     "The school counted the money each day. The top three classes were announced.",
+     "In the end they raised about $1,745. Most of it came in coins.",
+     "The money buys toys, food, and clothes. It helps families near their school."
+    ],
+    "fact": "",
+    "talk": "These students raised a lot of money with small coins. What could your class collect?"
+   }
+  ]
+ }
+}

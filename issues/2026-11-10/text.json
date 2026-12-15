@@ -1,0 +1,331 @@
+{
+ "date": "Tuesday, November 10, 2026",
+ "editions": {
+  "star": [
+   {
+    "id": "voyager",
+    "section": "Space",
+    "page": 1,
+    "headline": "Voyager 1 Is About to Be One Light-Day Away",
+    "deck": "On November 18 it becomes the first spacecraft ever to get that far from home",
+    "body": [
+     "NASA launched Voyager 1 in 1977, nearly fifty years ago, and it has been flying ever since.",
+     "On November 18, 2026, it reaches a distance no spacecraft has ever reached before: one light-day from Earth.",
+     "A light-day is how far light travels in a single day. Because light is the fastest thing in the universe, that distance is enormous, about 16.1 billion miles.",
+     "Radio signals travel at that same speed, so this changes how NASA talks to the spacecraft. A command sent on Monday arrives Tuesday, and Voyager's answer gets back on Wednesday.",
+     "Nothing happens to Voyager when it crosses the line. The milestone is a marker people invented, a way to measure how far our reach now goes."
+    ],
+    "fact": "Voyager carries a Golden Record of sounds and pictures from Earth, in case anyone ever finds it.",
+    "talk": "Every message to Voyager takes a day to arrive and a day to answer. How would that change the way you talk with a friend?"
+   },
+   {
+    "id": "notredame",
+    "section": "Sports",
+    "page": 2,
+    "headline": "Notre Dame Upsets the No. 1 Team in the Country",
+    "deck": "The 11th-ranked Irish held off Miami 31-24 in South Bend",
+    "body": [
+     "Notre Dame beat Miami 31-24 on Saturday, November 7, in South Bend, Indiana. Miami came into the game ranked No. 1 in college football. Notre Dame was ranked No. 11.",
+     "Every week during the season, experts rank the top 25 teams in order. When a team ranked far lower beats one ranked near the top, sportswriters call it an upset. Beating the No. 1 team is the biggest upset there is.",
+     "Notre Dame built a 17-3 lead by halftime. Miami rallied in the second half and made it close, scoring 21 points after the break, but the Irish held on at the end.",
+     "It was Miami's first loss of the season. Both teams are still in the hunt for the College Football Playoff, the tournament at the end of the year that decides the national champion."
+    ],
+    "fact": "Miami's quarterback threw for 276 yards and his team still lost the game.",
+    "talk": "The experts ranked Miami first and were wrong. Is it still worth ranking teams every week? Give a reason."
+   },
+   {
+    "id": "tyrannosaur",
+    "section": "Science",
+    "page": 2,
+    "headline": "A New Tyrannosaur, Fifteen Years in the Making",
+    "deck": "Tromerosaurus lived in Alberta 76 million years ago, but nobody knew it was new",
+    "body": [
+     "Scientists in Alberta have named a new species of tyrannosaur. That is the dinosaur family that includes T. rex. They call it Tromerosaurus.",
+     "Its bones came out of the ground in 2010 and 2011. For years nobody realized they were unusual. Researchers assumed the skeleton was a kind of tyrannosaur they already knew.",
+     "Mark Powers led the team that kept comparing the bones to other dinosaurs. One difference might mean nothing. But the differences kept adding up, until the team decided this animal was its own species.",
+     "Naming a species is slow work on purpose. Once a name is published, other scientists build on it."
+    ],
+    "fact": "The dinosaur lived in the Late Cretaceous period, roughly 76 million years ago.",
+    "talk": "Scientists waited years before announcing this instead of saying it right away. Was that the right choice? Give a reason."
+   },
+   {
+    "id": "watermouse",
+    "section": "Animals",
+    "page": 3,
+    "headline": "A Mouse Last Seen in 1927 Turns Up Alive",
+    "deck": "Scientists had feared the Ethiopian water mouse was extinct",
+    "body": [
+     "Researchers in Ethiopia have found a water mouse that nobody had seen since 1927. That is a gap of 99 years.",
+     "The species is amphibious, which means it lives both on land and in water. It hunts in fast forest streams high in the mountains.",
+     "Until now, science knew this animal from exactly one individual. It was collected in 1927. That single animal was enough to name the species. Almost nothing else was known, and many researchers assumed it had died out.",
+     "The team found it during the first full animal survey of the Yayu Biosphere Reserve. Animals that reappear like this are called lost species. Finding one is rare."
+    ],
+    "fact": "For 99 years, everything written about this mouse was based on a single animal.",
+    "talk": "An animal can stay hidden from scientists for almost a hundred years. Why might that happen? Give a reason."
+   },
+   {
+    "id": "frog",
+    "section": "World",
+    "page": 3,
+    "headline": "A New Frog Hops Out of China's Rainforest",
+    "deck": "The Hainan groove-toed frog is known from just two protected forests",
+    "body": [
+     "Researchers in China have named a new species of frog. They call it the Hainan groove-toed frog. Hainan is an island off the southern coast.",
+     "The team searched the forest from 2024 to 2026, working in a national park and a nature reserve. First they compared the frog's body to its closest relatives. Then they studied its genes, the instructions inside every living thing.",
+     "Together those tests showed the frog was genuinely new. It was not a familiar frog that just looked a little different.",
+     "So far it has been found nowhere else on Earth. It lives in thick evergreen forest, about 350 to 950 meters up."
+    ],
+    "fact": "Hainan's rainforest park has recorded more than 90 new plant and animal species in just five years.",
+    "talk": "New species keep being found inside protected forests. What might that tell you about places we have not protected? Give a reason."
+   },
+   {
+    "id": "moonbase",
+    "section": "Kids Making News",
+    "page": 4,
+    "headline": "NASA Asks Students to Help Build a Moon Base",
+    "deck": "A million dollars in prizes for ideas on six real problems",
+    "body": [
+     "NASA wants to build a permanent base near the Moon's south pole. People would live and work there, instead of just landing and leaving.",
+     "That means solving problems nobody has solved yet. So on November 8, NASA announced a contest with one million dollars in prizes.",
+     "Teams choose one of six challenges: making power, construction, life support, moving around, communications, and astronaut safety.",
+     "The contest is open to high school and college students in the United States. NASA says you need no engineering background at all. Teams have until January 25, 2027, to register. Finalists will present their ideas to NASA leaders."
+    ],
+    "fact": "NASA says you do not need engineering experience to enter, only a good idea.",
+    "talk": "NASA is asking students instead of only asking experts. Why might that be a smart thing to do? Give a reason."
+   },
+   {
+    "id": "leonids",
+    "section": "Sky Watch",
+    "page": 4,
+    "headline": "Look Up: Leonid Meteors, Then a Supermoon",
+    "deck": "Shooting stars peak on November 17 and 18, and the year's biggest full moon follows",
+    "body": [
+     "The Leonid meteor shower peaks on the night of November 17. The best time is after midnight, into the morning of November 18. In a dark sky you might count 10 to 15 meteors an hour. You do not need a telescope.",
+     "Meteors are not stars. They are specks of dust left behind by a comet. Most are no bigger than a grain of sand. They glow because they hit our air at huge speed and burn up.",
+     "The Northern Taurids come first, on November 11 and 12. There are fewer of them. But the Taurids can make fireballs bright enough to rival the planet Venus.",
+     "Then on November 24 comes a supermoon. That is a full moon that happens when the Moon is closest to Earth. It looks a little bigger and brighter."
+    ],
+    "fact": "Give your eyes about fifteen minutes in the dark before you start counting meteors.",
+    "talk": "People have watched the same meteor showers for thousands of years. Why do you think looking at the sky still matters? Give a reason."
+   },
+   {
+    "id": "bronxzoo",
+    "section": "Local: New York",
+    "page": 5,
+    "headline": "Bronx Zoo Lights Up, and Opens the Farmyard After Dark",
+    "deck": "Holiday Lights runs November 21 to January 3, with a new nighttime stop",
+    "body": [
+     "The Bronx Zoo opens its Holiday Lights festival on November 21. It runs on select nights through January 3.",
+     "There is something new this year. The Children's Zoo Farmyard will be open after dark. Visitors can pet and feed the gentle animals there. Two indoor exhibits also open at night: the World of Darkness and the World of Reptiles.",
+     "The lights are on from 4:30 to 8:00 at night.",
+     "Tickets must be booked online first. The zoo does not sell them at the gate for this event."
+    ],
+    "fact": "The zoo is in the Bronx, which is one of the five boroughs of New York City.",
+    "talk": "The zoo decorates for people but the animals live there all year. How should a zoo decide what to change at night? Give a reason."
+   },
+   {
+    "id": "aquarium",
+    "section": "Local: New York",
+    "page": 5,
+    "headline": "The Aquarium Plans Its First Winter Celebration",
+    "deck": "Holiday Tides runs December 26 to 31 at Coney Island",
+    "body": [
+     "The New York Aquarium has announced its first winter celebration. It is called Holiday Tides. It runs from December 26 to 31.",
+     "The plan includes a sea lion show and ice carving. There will also be animal enrichment. Enrichment is what zoos call giving animals puzzles, new objects, and new smells to explore. It keeps them curious.",
+     "The aquarium sits on 14 acres at Coney Island in Brooklyn, right on the Atlantic shore. Few large aquariums in the country are built on the ocean they show."
+    ],
+    "fact": "It is the oldest continuously operating aquarium in the United States, first opened in 1896.",
+    "talk": "Zoos give animals puzzles to keep them from getting bored. What does that suggest about animals? Give a reason."
+   },
+   {
+    "id": "rodent",
+    "section": "Science",
+    "page": 5,
+    "headline": "A Giant Rodent, Named From Two Teeth",
+    "deck": "Yakamys lived in Thailand about 35 million years ago",
+    "body": [
+     "Scientists have named a new giant rodent. They used two fossil teeth from a coal mine in Krabi, Thailand. The animal is called Yakamys.",
+     "The teeth were collected in 2004. The geologist who first saw the front tooth thought it was too big to be a rodent's. He was looking at a very big rodent.",
+     "The team thinks the animal weighed about 30 kilograms, or 66 pounds. It lived 33 to 35 million years ago. That weight is an estimate, not a measurement. Scientists work out size by comparing fossil teeth to animals alive today."
+    ],
+    "fact": "The largest rodent alive today is the capybara, which can outweigh this fossil animal.",
+    "talk": "The whole animal is known from two teeth. How sure should scientists be about its size? Give a reason."
+   }
+  ],
+  "dot": [
+   {
+    "id": "voyager",
+    "section": "Space",
+    "page": 1,
+    "headline": "Voyager Is Almost One Light-Day Away",
+    "deck": "",
+    "body": [
+     "A spaceship called Voyager 1 left Earth in 1977, almost 50 years ago. It has never stopped.",
+     "On November 18, Voyager 1 will be one light-day from Earth. No spaceship has ever been that far.",
+     "Light is the fastest thing there is. A light-day is how far light goes in one whole day. That is about 16 billion miles.",
+     "Radio messages move at the speed of light too. So a message from Earth takes a whole day to get there. The answer takes one more day to come back.",
+     "Voyager also carries a gold record with sounds from Earth on it."
+    ],
+    "fact": "",
+    "talk": "If you could put one sound from your life on that record, what would you pick? Why that one?"
+   },
+   {
+    "id": "notredame",
+    "section": "Sports",
+    "page": 2,
+    "headline": "Notre Dame Beats the Number One Team",
+    "deck": "",
+    "body": [
+     "On Saturday, November 7, two college football teams played a very big game.",
+     "Miami was ranked number 1. That means experts thought Miami was the best team in the whole country.",
+     "Notre Dame was ranked number 11. Most people thought Miami would win easily.",
+     "But Notre Dame won. The final score was 31 to 24.",
+     "When a team that nobody picks ends up winning, people call it an upset.",
+     "Notre Dame was ahead 17 to 3 at halftime. Then Miami started scoring and almost caught up. Notre Dame held on until the end.",
+     "It was Miami's first loss all year. Both teams can still play for the championship."
+    ],
+    "fact": "",
+    "talk": "Is it more fun to cheer for the team everyone says will win, or for the team nobody picks? Tell why."
+   },
+   {
+    "id": "tyrannosaur",
+    "section": "Science",
+    "page": 2,
+    "headline": "A New Dinosaur Finally Gets a Name",
+    "deck": "",
+    "body": [
+     "Scientists in Canada have named a new kind of dinosaur.",
+     "Its name is Tromerosaurus. It was a tyrannosaur. That is the same dinosaur family as T. rex.",
+     "It lived about 76 million years ago. It ate meat.",
+     "Here is the surprising part. People dug up its bones back in 2010 and 2011. That was 15 years ago.",
+     "But nobody knew the bones were new. Scientists thought it was a dinosaur they already knew about.",
+     "One scientist kept looking. He compared the bones to other dinosaurs, over and over, for years.",
+     "Slowly he saw little things that did not match. In the end, the team said this one was its own kind. So it got a brand new name."
+    ],
+    "fact": "",
+    "talk": "The scientists checked for years before saying the dinosaur was new. Why is checking your work a good idea? Tell why."
+   },
+   {
+    "id": "watermouse",
+    "section": "Animals",
+    "page": 3,
+    "headline": "A Mouse Nobody Had Seen in 99 Years",
+    "deck": "",
+    "body": [
+     "Scientists in Ethiopia found an animal they thought was gone forever.",
+     "It is called the Ethiopian water mouse. It is a good swimmer. It hunts for food in forest streams.",
+     "People had only ever found one of them. Just one. That was way back in 1927.",
+     "After that, nobody saw another one. Not for 99 years.",
+     "Many scientists thought the mouse was extinct. Extinct means there are none left alive anywhere.",
+     "Then a team went to a forest reserve in Ethiopia. They wanted to write down every animal living there.",
+     "They found the water mouse. It is still here after all."
+    ],
+    "fact": "",
+    "talk": "How do you think the scientists felt when they saw it? Why?"
+   },
+   {
+    "id": "frog",
+    "section": "World",
+    "page": 3,
+    "headline": "A New Frog Found in China",
+    "deck": "",
+    "body": [
+     "Scientists in China found a frog that nobody had ever named before.",
+     "They are calling it the Hainan groove-toed frog.",
+     "Hainan is an island in the south of China. It is warm there. It has a thick green rainforest.",
+     "The scientists looked for this frog for two whole years.",
+     "First they looked closely at its body. Then they checked its genes. Genes are like instructions inside every living thing. Genes can show when two animals are really different kinds.",
+     "So far the frog has only been found in two forests. Both of them are protected. That means people are not allowed to cut them down."
+    ],
+    "fact": "",
+    "talk": "Why is it a good idea to protect some forests? Tell why."
+   },
+   {
+    "id": "moonbase",
+    "section": "Kids Making News",
+    "page": 4,
+    "headline": "NASA Wants Students to Help",
+    "deck": "",
+    "body": [
+     "NASA wants to build a base on the Moon. Not just a quick visit. A place where people can stay and work.",
+     "That is very hard to do. There is no air on the Moon, and no water you can drink. The nights are long and freezing cold.",
+     "So NASA is asking students to help.",
+     "On November 8, NASA started a contest. The prize money adds up to one million dollars.",
+     "Students pick one of six problems to solve: making power, building, breathing, getting around, talking to Earth, and staying safe.",
+     "NASA says you do not need to be an expert. You just need a good idea.",
+     "The best teams will show their plans to NASA leaders."
+    ],
+    "fact": "",
+    "talk": "Which of those six problems sounds most interesting to you? Tell why."
+   },
+   {
+    "id": "leonids",
+    "section": "Sky Watch",
+    "page": 4,
+    "headline": "Shooting Stars Are Coming",
+    "deck": "",
+    "body": [
+     "Next week the night sky puts on a show. You do not need a telescope. You just need your eyes.",
+     "It is called the Leonid meteor shower. It happens every November.",
+     "The best night is November 17 going into the morning of November 18.",
+     "If the sky is dark, you might see 10 or 15 shooting stars in an hour.",
+     "Here is a secret. Shooting stars are not stars at all. They are tiny bits of dust. Most are no bigger than a grain of sand.",
+     "The dust hits the air above us so fast that it glows.",
+     "Then on November 24 there is a supermoon. That is a full moon that comes a little closer to Earth. It looks bigger and brighter."
+    ],
+    "fact": "",
+    "talk": "Would you rather get up early to see shooting stars, or stay up to see the supermoon? Tell why."
+   },
+   {
+    "id": "bronxzoo",
+    "section": "Local: New York",
+    "page": 5,
+    "headline": "The Zoo Turns On Its Lights",
+    "deck": "",
+    "body": [
+     "The Bronx Zoo is getting ready for winter nights.",
+     "Its Holiday Lights show opens on November 21. It runs on some nights all the way to January 3.",
+     "There is something new this year. The Children's Zoo Farmyard will be open after dark. That is where you can pet the animals and feed them.",
+     "Two other animal houses will be open at night too. One is the World of Darkness. One is the World of Reptiles.",
+     "The lights are on from 4:30 until 8 at night.",
+     "One thing to know. You have to get your ticket on a computer first. They do not sell any at the gate."
+    ],
+    "fact": "",
+    "talk": "Would you rather visit a zoo in the daytime or at night? Tell why."
+   },
+   {
+    "id": "aquarium",
+    "section": "Local: New York",
+    "page": 5,
+    "headline": "The Aquarium Plans a Winter Party",
+    "deck": "",
+    "body": [
+     "The New York Aquarium is in Brooklyn. It sits right next to the ocean at Coney Island.",
+     "It just announced its first winter party. It is called Holiday Tides.",
+     "It happens from December 26 to December 31.",
+     "There will be a sea lion show. There will be people carving shapes out of big blocks of ice.",
+     "And there will be animal enrichment. That is a word zoos use. It means giving animals puzzles and new things to explore so they do not get bored."
+    ],
+    "fact": "",
+    "talk": "If you could give one zoo animal a new toy, what would you give it? Tell why."
+   },
+   {
+    "id": "rodent",
+    "section": "Science",
+    "page": 5,
+    "headline": "A Giant Rat, From Just Two Teeth",
+    "deck": "",
+    "body": [
+     "Scientists named a brand new animal this week. They did it using only two teeth.",
+     "The teeth came from a coal mine in Thailand.",
+     "They were found a long time ago, back in 2004. One scientist thought the front tooth was too big to come from a rat. He was wrong. It was a rat. A giant one.",
+     "The animal lived about 35 million years ago.",
+     "Scientists think it weighed about 66 pounds. That is about as much as a big dog.",
+     "They cannot weigh it, of course. They guess its size by comparing its teeth to animals alive today."
+    ],
+    "fact": "",
+    "talk": "Scientists guessed how big the animal was from two teeth. What else could teeth tell you about an animal? Tell why."
+   }
+  ]
+ }
+}

@@ -1,0 +1,508 @@
+[
+ {
+  "slug": "2026-12-13",
+  "date": "Sunday, December 13, 2026",
+  "label": "",
+  "number": 8,
+  "volume": 1,
+  "cover": "A New Telescope Sends Home Its First Pictures",
+  "headlines": [
+   "A New Telescope Sends Home Its First Pictures",
+   "The Biggest Full Moon in Almost Nine Years",
+   "A Pass Catcher Wins Football's Biggest Prize",
+   "A Glowing Scorpion Nobody Had Named",
+   "A Snake Waited Sixty Years in a Jar",
+   "Monday Is the Shortest Day of the Year",
+   "A Giant New Telescope Opens in Chile",
+   "Students Fill Reindeer Jars With Coins"
+  ],
+  "editions": {
+   "star": {
+    "pdf": "issues/2026-12-13/edition-star.pdf",
+    "pages": [
+     "issues/2026-12-13/star-01.jpg",
+     "issues/2026-12-13/star-02.jpg",
+     "issues/2026-12-13/star-03.jpg",
+     "issues/2026-12-13/star-04.jpg",
+     "issues/2026-12-13/star-05.jpg",
+     "issues/2026-12-13/star-06.jpg",
+     "issues/2026-12-13/star-07.jpg",
+     "issues/2026-12-13/star-08.jpg",
+     "issues/2026-12-13/star-09.jpg",
+     "issues/2026-12-13/star-10.jpg",
+     "issues/2026-12-13/star-11.jpg",
+     "issues/2026-12-13/star-12.jpg",
+     "issues/2026-12-13/star-13.jpg",
+     "issues/2026-12-13/star-14.jpg",
+     "issues/2026-12-13/star-15.jpg"
+    ]
+   },
+   "dot": {
+    "pdf": "issues/2026-12-13/edition-dot.pdf",
+    "pages": [
+     "issues/2026-12-13/dot-01.jpg",
+     "issues/2026-12-13/dot-02.jpg",
+     "issues/2026-12-13/dot-03.jpg",
+     "issues/2026-12-13/dot-04.jpg",
+     "issues/2026-12-13/dot-05.jpg",
+     "issues/2026-12-13/dot-06.jpg",
+     "issues/2026-12-13/dot-07.jpg",
+     "issues/2026-12-13/dot-08.jpg",
+     "issues/2026-12-13/dot-09.jpg",
+     "issues/2026-12-13/dot-10.jpg",
+     "issues/2026-12-13/dot-11.jpg",
+     "issues/2026-12-13/dot-12.jpg",
+     "issues/2026-12-13/dot-13.jpg",
+     "issues/2026-12-13/dot-14.jpg",
+     "issues/2026-12-13/dot-15.jpg"
+    ]
+   }
+  },
+  "activities": {
+   "star": "issues/2026-12-13/activities-star.html",
+   "dot": "issues/2026-12-13/activities-dot.html"
+  },
+  "text": "issues/2026-12-13/text.json"
+ },
+ {
+  "slug": "2026-12-06",
+  "date": "Sunday, December 6, 2026",
+  "label": "",
+  "number": 7,
+  "volume": 1,
+  "cover": "A New Space Telescope Shows Its First Pictures on Monday",
+  "headlines": [
+   "A New Space Telescope Shows Its First Pictures on Monday",
+   "Scientists Name a New Dinosaur After a Dragon",
+   "A Giraffe Is Born Almost Six Feet Tall",
+   "One of Only Four Ankylosaurus Skulls Goes to the Smithsonian",
+   "A Kick as Time Expired Wins a Championship",
+   "A Spacecraft Uses Earth as a Slingshot",
+   "The Best Meteor Shower of the Year Peaks Next Sunday",
+   "Fourth Graders Spend a Month Helping a Classmate"
+  ],
+  "editions": {
+   "star": {
+    "pdf": "issues/2026-12-06/edition-star.pdf",
+    "pages": [
+     "issues/2026-12-06/star-01.jpg",
+     "issues/2026-12-06/star-02.jpg",
+     "issues/2026-12-06/star-03.jpg",
+     "issues/2026-12-06/star-04.jpg",
+     "issues/2026-12-06/star-05.jpg",
+     "issues/2026-12-06/star-06.jpg",
+     "issues/2026-12-06/star-07.jpg",
+     "issues/2026-12-06/star-08.jpg",
+     "issues/2026-12-06/star-09.jpg",
+     "issues/2026-12-06/star-10.jpg",
+     "issues/2026-12-06/star-11.jpg",
+     "issues/2026-12-06/star-12.jpg",
+     "issues/2026-12-06/star-13.jpg",
+     "issues/2026-12-06/star-14.jpg",
+     "issues/2026-12-06/star-15.jpg"
+    ]
+   },
+   "dot": {
+    "pdf": "issues/2026-12-06/edition-dot.pdf",
+    "pages": [
+     "issues/2026-12-06/dot-01.jpg",
+     "issues/2026-12-06/dot-02.jpg",
+     "issues/2026-12-06/dot-03.jpg",
+     "issues/2026-12-06/dot-04.jpg",
+     "issues/2026-12-06/dot-05.jpg",
+     "issues/2026-12-06/dot-06.jpg",
+     "issues/2026-12-06/dot-07.jpg",
+     "issues/2026-12-06/dot-08.jpg",
+     "issues/2026-12-06/dot-09.jpg",
+     "issues/2026-12-06/dot-10.jpg",
+     "issues/2026-12-06/dot-11.jpg",
+     "issues/2026-12-06/dot-12.jpg",
+     "issues/2026-12-06/dot-13.jpg",
+     "issues/2026-12-06/dot-14.jpg",
+     "issues/2026-12-06/dot-15.jpg"
+    ]
+   }
+  },
+  "activities": {
+   "star": "issues/2026-12-06/activities-star.html",
+   "dot": "issues/2026-12-06/activities-dot.html"
+  },
+  "text": "issues/2026-12-06/text.json"
+ },
+ {
+  "slug": "2026-11-29",
+  "date": "Sunday, November 29, 2026",
+  "label": "",
+  "number": 6,
+  "volume": 1,
+  "cover": "A Cargo Ship Named for an Apollo Hero Heads for Orbit",
+  "headlines": [
+   "A Cargo Ship Named for an Apollo Hero Heads for Orbit",
+   "For the First Time in 100 Years, the Parade Skipped Thanksgiving",
+   "A Plan to Put Computers in Orbit Clears Its First Hurdle",
+   "Ohio State Shuts Out Michigan, 45 to 0",
+   "The Oregon Zoo Introduces a Baby Armadillo Named Rook",
+   "Two Spacecraft Take One Last Look at Home",
+   "Two Rhino Calves Arrive Two Days Apart",
+   "Ninth Graders on Long Island Fill a Food Pantry"
+  ],
+  "editions": {
+   "star": {
+    "pdf": "issues/2026-11-29/edition-star.pdf",
+    "pages": [
+     "issues/2026-11-29/star-01.jpg",
+     "issues/2026-11-29/star-02.jpg",
+     "issues/2026-11-29/star-03.jpg",
+     "issues/2026-11-29/star-04.jpg",
+     "issues/2026-11-29/star-05.jpg",
+     "issues/2026-11-29/star-06.jpg",
+     "issues/2026-11-29/star-07.jpg",
+     "issues/2026-11-29/star-08.jpg",
+     "issues/2026-11-29/star-09.jpg",
+     "issues/2026-11-29/star-10.jpg",
+     "issues/2026-11-29/star-11.jpg",
+     "issues/2026-11-29/star-12.jpg",
+     "issues/2026-11-29/star-13.jpg",
+     "issues/2026-11-29/star-14.jpg",
+     "issues/2026-11-29/star-15.jpg"
+    ]
+   },
+   "dot": {
+    "pdf": "issues/2026-11-29/edition-dot.pdf",
+    "pages": [
+     "issues/2026-11-29/dot-01.jpg",
+     "issues/2026-11-29/dot-02.jpg",
+     "issues/2026-11-29/dot-03.jpg",
+     "issues/2026-11-29/dot-04.jpg",
+     "issues/2026-11-29/dot-05.jpg",
+     "issues/2026-11-29/dot-06.jpg",
+     "issues/2026-11-29/dot-07.jpg",
+     "issues/2026-11-29/dot-08.jpg",
+     "issues/2026-11-29/dot-09.jpg",
+     "issues/2026-11-29/dot-10.jpg",
+     "issues/2026-11-29/dot-11.jpg",
+     "issues/2026-11-29/dot-12.jpg",
+     "issues/2026-11-29/dot-13.jpg",
+     "issues/2026-11-29/dot-14.jpg",
+     "issues/2026-11-29/dot-15.jpg"
+    ]
+   }
+  },
+  "activities": {
+   "star": "issues/2026-11-29/activities-star.html",
+   "dot": "issues/2026-11-29/activities-dot.html"
+  },
+  "text": "issues/2026-11-29/text.json"
+ },
+ {
+  "slug": "2026-11-22",
+  "date": "Sunday, November 22, 2026",
+  "label": "",
+  "number": 5,
+  "volume": 1,
+  "cover": "A Supermoon Tuesday, and Four Planets Before Breakfast",
+  "headlines": [
+   "A Supermoon Tuesday, and Four Planets Before Breakfast",
+   "Four Years On, a Spacecraft Arrives to Inspect Our Handiwork",
+   "Half a Million Years Ago, Somebody Kept the Pretty Rocks",
+   "A Hundred Years of Giant Balloons Over Manhattan",
+   "A New Otter Lands in Santa Barbara",
+   "After Eight Years and Ten Billion Kilometers, First Light",
+   "A Hundred-Year-Old Fossil Redraws the Family Tree",
+   "The Empire State Building Went Gold for Voyager"
+  ],
+  "editions": {
+   "star": {
+    "pdf": "issues/2026-11-22/edition-star.pdf",
+    "pages": [
+     "issues/2026-11-22/star-01.jpg",
+     "issues/2026-11-22/star-02.jpg",
+     "issues/2026-11-22/star-03.jpg",
+     "issues/2026-11-22/star-04.jpg",
+     "issues/2026-11-22/star-05.jpg",
+     "issues/2026-11-22/star-06.jpg",
+     "issues/2026-11-22/star-07.jpg",
+     "issues/2026-11-22/star-08.jpg",
+     "issues/2026-11-22/star-09.jpg",
+     "issues/2026-11-22/star-10.jpg",
+     "issues/2026-11-22/star-11.jpg",
+     "issues/2026-11-22/star-12.jpg",
+     "issues/2026-11-22/star-13.jpg",
+     "issues/2026-11-22/star-14.jpg",
+     "issues/2026-11-22/star-15.jpg"
+    ]
+   },
+   "dot": {
+    "pdf": "issues/2026-11-22/edition-dot.pdf",
+    "pages": [
+     "issues/2026-11-22/dot-01.jpg",
+     "issues/2026-11-22/dot-02.jpg",
+     "issues/2026-11-22/dot-03.jpg",
+     "issues/2026-11-22/dot-04.jpg",
+     "issues/2026-11-22/dot-05.jpg",
+     "issues/2026-11-22/dot-06.jpg",
+     "issues/2026-11-22/dot-07.jpg",
+     "issues/2026-11-22/dot-08.jpg",
+     "issues/2026-11-22/dot-09.jpg",
+     "issues/2026-11-22/dot-10.jpg",
+     "issues/2026-11-22/dot-11.jpg",
+     "issues/2026-11-22/dot-12.jpg",
+     "issues/2026-11-22/dot-13.jpg",
+     "issues/2026-11-22/dot-14.jpg",
+     "issues/2026-11-22/dot-15.jpg"
+    ]
+   }
+  },
+  "activities": {
+   "star": "issues/2026-11-22/activities-star.html",
+   "dot": "issues/2026-11-22/activities-dot.html"
+  },
+  "text": "issues/2026-11-22/text.json"
+ },
+ {
+  "slug": "2026-11-15",
+  "date": "Sunday, November 15, 2026",
+  "label": "",
+  "number": 4,
+  "volume": 1,
+  "cover": "Two New Howler Monkeys, Hiding in Plain Sight",
+  "headlines": [
+   "Two New Howler Monkeys, Hiding in Plain Sight",
+   "South Africa Names a New Dinosaur",
+   "Texas Wins at LSU by a Single Point",
+   "Mongolia's Largest Ancient Tomb Gives Up Its Secrets",
+   "Neanderthals Walked on Flatter Feet",
+   "Mars and Jupiter Meet in the Morning Sky",
+   "Westbury's Free Holiday Walk-Through Is Open",
+   "Voyager 1 Reaches One Light-Day on Wednesday"
+  ],
+  "editions": {
+   "star": {
+    "pdf": "issues/2026-11-15/edition-star.pdf",
+    "pages": [
+     "issues/2026-11-15/star-01.jpg",
+     "issues/2026-11-15/star-02.jpg",
+     "issues/2026-11-15/star-03.jpg",
+     "issues/2026-11-15/star-04.jpg",
+     "issues/2026-11-15/star-05.jpg",
+     "issues/2026-11-15/star-06.jpg",
+     "issues/2026-11-15/star-07.jpg",
+     "issues/2026-11-15/star-08.jpg",
+     "issues/2026-11-15/star-09.jpg",
+     "issues/2026-11-15/star-10.jpg",
+     "issues/2026-11-15/star-11.jpg",
+     "issues/2026-11-15/star-12.jpg",
+     "issues/2026-11-15/star-13.jpg",
+     "issues/2026-11-15/star-14.jpg",
+     "issues/2026-11-15/star-15.jpg"
+    ]
+   },
+   "dot": {
+    "pdf": "issues/2026-11-15/edition-dot.pdf",
+    "pages": [
+     "issues/2026-11-15/dot-01.jpg",
+     "issues/2026-11-15/dot-02.jpg",
+     "issues/2026-11-15/dot-03.jpg",
+     "issues/2026-11-15/dot-04.jpg",
+     "issues/2026-11-15/dot-05.jpg",
+     "issues/2026-11-15/dot-06.jpg",
+     "issues/2026-11-15/dot-07.jpg",
+     "issues/2026-11-15/dot-08.jpg",
+     "issues/2026-11-15/dot-09.jpg",
+     "issues/2026-11-15/dot-10.jpg",
+     "issues/2026-11-15/dot-11.jpg",
+     "issues/2026-11-15/dot-12.jpg",
+     "issues/2026-11-15/dot-13.jpg",
+     "issues/2026-11-15/dot-14.jpg",
+     "issues/2026-11-15/dot-15.jpg"
+    ]
+   }
+  },
+  "activities": {
+   "star": "issues/2026-11-15/activities-star.html",
+   "dot": "issues/2026-11-15/activities-dot.html"
+  },
+  "text": "issues/2026-11-15/text.json"
+ },
+ {
+  "slug": "2026-11-10",
+  "date": "Tuesday, November 10, 2026",
+  "label": "",
+  "number": 3,
+  "volume": 1,
+  "cover": "Voyager 1 Is About to Be One Light-Day Away",
+  "headlines": [
+   "Voyager 1 Is About to Be One Light-Day Away",
+   "Notre Dame Upsets the No. 1 Team in the Country",
+   "A New Tyrannosaur, Fifteen Years in the Making",
+   "A Mouse Last Seen in 1927 Turns Up Alive",
+   "A New Frog Hops Out of China's Rainforest",
+   "NASA Asks Students to Help Build a Moon Base",
+   "Look Up: Leonid Meteors, Then a Supermoon",
+   "Bronx Zoo Lights Up, and Opens the Farmyard After Dark",
+   "The Aquarium Plans Its First Winter Celebration",
+   "A Giant Rodent, Named From Two Teeth"
+  ],
+  "editions": {
+   "star": {
+    "pdf": "issues/2026-11-10/edition-star.pdf",
+    "pages": [
+     "issues/2026-11-10/star-01.jpg",
+     "issues/2026-11-10/star-02.jpg",
+     "issues/2026-11-10/star-03.jpg",
+     "issues/2026-11-10/star-04.jpg",
+     "issues/2026-11-10/star-05.jpg",
+     "issues/2026-11-10/star-06.jpg",
+     "issues/2026-11-10/star-07.jpg",
+     "issues/2026-11-10/star-08.jpg",
+     "issues/2026-11-10/star-09.jpg",
+     "issues/2026-11-10/star-10.jpg",
+     "issues/2026-11-10/star-11.jpg",
+     "issues/2026-11-10/star-12.jpg",
+     "issues/2026-11-10/star-13.jpg",
+     "issues/2026-11-10/star-14.jpg",
+     "issues/2026-11-10/star-15.jpg"
+    ]
+   },
+   "dot": {
+    "pdf": "issues/2026-11-10/edition-dot.pdf",
+    "pages": [
+     "issues/2026-11-10/dot-01.jpg",
+     "issues/2026-11-10/dot-02.jpg",
+     "issues/2026-11-10/dot-03.jpg",
+     "issues/2026-11-10/dot-04.jpg",
+     "issues/2026-11-10/dot-05.jpg",
+     "issues/2026-11-10/dot-06.jpg",
+     "issues/2026-11-10/dot-07.jpg",
+     "issues/2026-11-10/dot-08.jpg",
+     "issues/2026-11-10/dot-09.jpg",
+     "issues/2026-11-10/dot-10.jpg",
+     "issues/2026-11-10/dot-11.jpg",
+     "issues/2026-11-10/dot-12.jpg",
+     "issues/2026-11-10/dot-13.jpg",
+     "issues/2026-11-10/dot-14.jpg",
+     "issues/2026-11-10/dot-15.jpg"
+    ]
+   }
+  },
+  "activities": {
+   "star": "issues/2026-11-10/activities-star.html",
+   "dot": "issues/2026-11-10/activities-dot.html"
+  },
+  "text": "issues/2026-11-10/text.json"
+ },
+ {
+  "slug": "2026-11-04",
+  "date": "Wednesday, November 4, 2026",
+  "label": "",
+  "number": 2,
+  "volume": 1,
+  "cover": "Brewers Win Their First World Series Ever!",
+  "headlines": [
+   "Brewers Win Their First World Series Ever!",
+   "Election Day Changes Who Leads Congress",
+   "Hochul Wins Another Term as Governor",
+   "Big Surprises at the New York City Marathon",
+   "NASA's Swift Telescope Says Goodbye",
+   "Mars Crew Steps Outside After 378 Days",
+   "November's Sky Show",
+   "4,000-Year-Old Paw Prints Found in Turkey",
+   "San Antonio Zoo Welcomes a Baby Sloth",
+   "Winners Named at Junior Innovators Contest"
+  ],
+  "editions": {
+   "star": {
+    "pdf": "issues/2026-11-04/edition-star.pdf",
+    "pages": [
+     "issues/2026-11-04/star-01.jpg",
+     "issues/2026-11-04/star-02.jpg",
+     "issues/2026-11-04/star-03.jpg",
+     "issues/2026-11-04/star-04.jpg",
+     "issues/2026-11-04/star-05.jpg",
+     "issues/2026-11-04/star-06.jpg",
+     "issues/2026-11-04/star-07.jpg",
+     "issues/2026-11-04/star-08.jpg",
+     "issues/2026-11-04/star-09.jpg",
+     "issues/2026-11-04/star-10.jpg"
+    ]
+   },
+   "dot": {
+    "pdf": "issues/2026-11-04/edition-dot.pdf",
+    "pages": [
+     "issues/2026-11-04/dot-01.jpg",
+     "issues/2026-11-04/dot-02.jpg",
+     "issues/2026-11-04/dot-03.jpg",
+     "issues/2026-11-04/dot-04.jpg",
+     "issues/2026-11-04/dot-05.jpg",
+     "issues/2026-11-04/dot-06.jpg",
+     "issues/2026-11-04/dot-07.jpg",
+     "issues/2026-11-04/dot-08.jpg",
+     "issues/2026-11-04/dot-09.jpg",
+     "issues/2026-11-04/dot-10.jpg"
+    ]
+   }
+  },
+  "activities": {
+   "star": "issues/2026-11-04/activities-star.html",
+   "dot": "issues/2026-11-04/activities-dot.html"
+  },
+  "text": "issues/2026-11-04/text.json"
+ },
+ {
+  "slug": "2026-10-25",
+  "date": "Sunday, October 25, 2026",
+  "label": "",
+  "number": 1,
+  "volume": 1,
+  "cover": "NASA's New Plan to Return to the Moon",
+  "headlines": [
+   "NASA's New Plan to Return to the Moon",
+   "Early Voting Opens in New York",
+   "Time to Fall Back!",
+   "Brewers Win Two Close Games to Start the World Series",
+   "This Snake Rolls Like a Wheel!",
+   "Knicks Raise a Championship Banner at the Garden",
+   "Look Up for the Hunter's Moon",
+   "Norway Plans Age Limits for Some Apps and Games",
+   "Flower Bullies!",
+   "Young Scientists in D.C."
+  ],
+  "editions": {
+   "star": {
+    "pdf": "issues/2026-10-25/edition-star.pdf",
+    "pages": [
+     "issues/2026-10-25/star-01.jpg",
+     "issues/2026-10-25/star-02.jpg",
+     "issues/2026-10-25/star-03.jpg",
+     "issues/2026-10-25/star-04.jpg",
+     "issues/2026-10-25/star-05.jpg",
+     "issues/2026-10-25/star-06.jpg",
+     "issues/2026-10-25/star-07.jpg",
+     "issues/2026-10-25/star-08.jpg",
+     "issues/2026-10-25/star-09.jpg",
+     "issues/2026-10-25/star-10.jpg"
+    ]
+   },
+   "dot": {
+    "pdf": "issues/2026-10-25/edition-dot.pdf",
+    "pages": [
+     "issues/2026-10-25/dot-01.jpg",
+     "issues/2026-10-25/dot-02.jpg",
+     "issues/2026-10-25/dot-03.jpg",
+     "issues/2026-10-25/dot-04.jpg",
+     "issues/2026-10-25/dot-05.jpg",
+     "issues/2026-10-25/dot-06.jpg",
+     "issues/2026-10-25/dot-07.jpg",
+     "issues/2026-10-25/dot-08.jpg",
+     "issues/2026-10-25/dot-09.jpg",
+     "issues/2026-10-25/dot-10.jpg"
+    ]
+   }
+  },
+  "activities": {
+   "star": "issues/2026-10-25/activities-star.html",
+   "dot": "issues/2026-10-25/activities-dot.html"
+  },
+  "text": "issues/2026-10-25/text.json"
+ }
+]

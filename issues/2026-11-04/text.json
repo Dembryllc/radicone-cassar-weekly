@@ -1,0 +1,324 @@
+{
+ "date": "Wednesday, November 4, 2026",
+ "editions": {
+  "star": [
+   {
+    "id": "brewers",
+    "section": "Sports",
+    "page": 1,
+    "headline": "Brewers Win Their First World Series Ever!",
+    "deck": "Milwaukee beats Tampa Bay 4-1 in Game 5 to end a 57-year wait",
+    "body": [
+     "The Milwaukee Brewers are baseball's champions. On October 28, they beat the Tampa Bay Rays 4-1 in Game 5 to win the World Series four games to one.",
+     "It is the first championship in the team's history. The team started in 1969 as the Seattle Pilots and moved to Milwaukee a year later. Its only other trip to the World Series, in 1982, ended in a loss.",
+     "In Game 5, pitcher Jacob Misiorowski kept the Rays from scoring for more than five innings. His fastballs averaged about 101 miles per hour. The Rays got only four hits all game.",
+     "To reach the World Series, the Brewers first had to beat the Los Angeles Dodgers, who had won the last two titles. Tampa Bay won only one game in the series, a 12-inning thriller in Game 4."
+    ],
+    "fact": "The Brewers' mascot, Bernie Brewer, rides a big yellow slide in the ballpark when a Brewers player hits a home run.",
+    "talk": "The Brewers waited 57 years for a title. Is a win sweeter after a long wait? Why or why not?"
+   },
+   {
+    "id": "election",
+    "section": "Nation",
+    "page": 2,
+    "headline": "Election Day Changes Who Leads Congress",
+    "deck": "Democrats are projected to win control of both the House and the Senate",
+    "body": [
+     "Americans voted on Tuesday, November 3, in the midterm election. It is called a midterm because it happens in the middle of a president's four-year term.",
+     "Voters chose members of Congress, the part of the government that writes the nation's laws. Congress has two chambers, or parts: the Senate and the House of Representatives. Each state has two senators. States with more people have more members in the House.",
+     "Before the election, Republicans held more seats in both chambers. News organizations now project that Democrats will hold more seats in both. A projection is a careful prediction based on the votes counted so far. Some races are still too close to call.",
+     "President Trump, a Republican, said he congratulated the Democrats. The new Congress begins in January. To pass a law, both chambers must agree on it, and then the president signs it."
+    ],
+    "fact": "There are 100 senators and 435 members of the House of Representatives.",
+    "talk": "Why do you think our country has elections every two years for the House instead of every ten years? Give a reason."
+   },
+   {
+    "id": "governor",
+    "section": "Local: New York",
+    "page": 2,
+    "headline": "Hochul Wins Another Term as Governor",
+    "deck": "Nassau County Executive Bruce Blakeman called to congratulate her",
+    "body": [
+     "New Yorkers chose their governor on Election Day. Governor Kathy Hochul, a Democrat, won a second full four-year term. She beat Republican Bruce Blakeman. He is the leader of Nassau County, where our school is.",
+     "A governor is the leader of a state. The governor signs or says no to new state laws. The governor also helps plan how the state spends its money and runs state groups, like the ones in charge of parks and roads.",
+     "News reports called the race soon after the polls closed. That night, Blakeman phoned Hochul to congratulate her. This kind of call is an old tradition in American elections. It shows that both sides accept what the voters chose.",
+     "New Yorkers also re-elected Letitia James as attorney general, the state's top lawyer."
+    ],
+    "fact": "New York's governor works in Albany, the state capital, not in New York City.",
+    "talk": "Why do you think it matters that the person who loses an election calls the winner? Explain your thinking."
+   },
+   {
+    "id": "marathon",
+    "section": "Local: New York",
+    "page": 3,
+    "headline": "Big Surprises at the New York City Marathon",
+    "deck": "A first-time marathoner wins, and an American woman makes the top three",
+    "body": [
+     "Tens of thousands of runners raced through all five boroughs on Sunday, November 1. It was the 55th New York City Marathon. The race starts on Staten Island and ends in Central Park.",
+     "Andreas Almgren of Sweden won the men's race in 2 hours, 6 minutes and 1 second. It was his very first marathon! No one from Sweden had ever won one of the world's biggest marathons before.",
+     "Sheila Chepkirui of Kenya won the women's race. She also won in New York two years ago. American Jess McClain came in second, just six seconds behind. No American woman had finished in the top three since 2018.",
+     "In the wheelchair races, Marcel Hug of Switzerland won the men's race for the eighth time. Catherine Debrunner, also from Switzerland, won the women's race."
+    ],
+    "fact": "A marathon is 26.2 miles long. That is about how far it is from Oceanside to the middle of Manhattan.",
+    "talk": "Andreas Almgren won the first marathon he ever ran. What do you think helped him do so well? Explain."
+   },
+   {
+    "id": "swift",
+    "section": "Space",
+    "page": 3,
+    "headline": "NASA's Swift Telescope Says Goodbye",
+    "deck": "After almost 22 years in space, the telescope is falling back to Earth",
+    "body": [
+     "NASA's Swift Observatory, a telescope that circled Earth, was expected to fall back to Earth on Wednesday, November 4. Swift was launched on November 20, 2004.",
+     "Swift studied gamma-ray bursts. NASA calls them the most powerful explosions in the universe. Swift also watched exploding stars, faraway galaxies, comets and asteroids.",
+     "Why is it falling? The Sun has been very active lately. That heated the air high above Earth and made it puff out. Swift had to push through more air, which slowed it down and pulled it lower. In July, a company sent a robot spacecraft to push Swift higher, but the rescue did not work.",
+     "Swift weighs about 3,200 pounds. Most of it will burn up as it falls. NASA says the chance that a piece hurts anyone is very small."
+    ],
+    "fact": "Swift was named after the bird called the swift, because it could turn quickly to look at a new burst in space.",
+    "talk": "Should NASA keep trying to rescue old telescopes, or spend the money building new ones? Give a reason."
+   },
+   {
+    "id": "mars",
+    "section": "Science",
+    "page": 4,
+    "headline": "Mars Crew Steps Outside After 378 Days",
+    "deck": "Four volunteers spent a year inside NASA's pretend Mars home",
+    "body": [
+     "Four volunteers walked out of a pretend Mars home in Houston, Texas, on October 31. They had lived inside for 378 days.",
+     "The mission is called CHAPEA. NASA uses it to learn how people stay healthy and work together on a long trip to Mars. The home was built with a giant 3D printer and is about the size of a large house.",
+     "The crew lived the way astronauts would on Mars. They grew vegetables, fixed equipment, and did \"Marswalks\" in a pretend Mars yard. Messages to and from home were delayed, because real radio signals take many minutes to travel between Earth and Mars.",
+     "Now NASA scientists will study what the crew learned to help plan real trips to the Moon and Mars."
+    ],
+    "fact": "Mars is so far away that a radio message can take more than 20 minutes to get there from Earth.",
+    "talk": "Would you volunteer to live in the pretend Mars home for a year? Why or why not?"
+   },
+   {
+    "id": "sky",
+    "section": "Sky Watch",
+    "page": 4,
+    "headline": "November's Sky Show",
+    "deck": "Meteor showers, two planets side by side, and the first of three supermoons",
+    "body": [
+     "November is a great month for skywatchers. NASA lists several things to look for.",
+     "Meteors, or shooting stars, are bits of space dust that burn up in our atmosphere. The Northern Taurid meteor shower peaks around November 12. It does not have many meteors, but some are bright fireballs. The Leonid meteor shower is best before dawn on November 17 and 18.",
+     "On November 15 and 16, look low in the southeast before sunrise. Jupiter and Mars will appear very close together.",
+     "On November 24, a full supermoon rises in the east around sunset. A supermoon happens when the full moon is near the closest point of its orbit, so it looks a little bigger and brighter. It is the first of three supermoons in a row."
+    ],
+    "fact": "Most meteors are smaller than a grain of sand, but they glow brightly because they hit our air so fast.",
+    "talk": "Which November sky event would you most like to see? Explain your choice."
+   },
+   {
+    "id": "dogprint",
+    "section": "World",
+    "page": 5,
+    "headline": "4,000-Year-Old Paw Prints Found in Turkey",
+    "deck": "A dog walked across bricks before they dried, long, long ago",
+    "body": [
+     "Archaeologists in Turkey have found dog paw prints pressed into mud bricks about 4,000 years old. Archaeologists are scientists who study how people lived long ago.",
+     "The prints were found at Tav\u015fanl\u0131 H\u00f6y\u00fck, a hill in western Turkey where people lived for thousands of years. The bricks were made of mud and dried in the sun. They were part of a wall that fell during a fire long ago.",
+     "The dog probably stepped on the bricks while they were still soft. Its paw prints hardened and lasted for thousands of years."
+    ],
+    "fact": "Dogs were the first animals people tamed, long before cats, cows or horses.",
+    "talk": "If someone found your footprint 4,000 years from now, what would you want them to learn about you?"
+   },
+   {
+    "id": "sloth",
+    "section": "Animals",
+    "page": 5,
+    "headline": "San Antonio Zoo Welcomes a Baby Sloth",
+    "deck": "It is the zoo's first sloth baby since 2010",
+    "body": [
+     "The San Antonio Zoo in Texas has a new baby two-toed sloth. It was born on October 25 to mom Aluna and dad Sol. It is the zoo's first baby sloth in 16 years.",
+     "Two-toed sloths live in the rainforests of Central and South America. They spend almost their whole lives hanging upside down in trees. They move slowly to save energy.",
+     "For now, mother and baby are staying out of sight so they can bond. Zoo doctors are keeping an eye on them."
+    ],
+    "fact": "Sloths move so slowly that tiny green plants called algae can grow in their fur.",
+    "talk": "Why do you think the zoo keeps the baby away from visitors at first? Give a reason."
+   },
+   {
+    "id": "inventors",
+    "section": "Kids Making News",
+    "page": 5,
+    "headline": "Winners Named at Junior Innovators Contest",
+    "deck": "A germ catcher and a wildfire fighter take top prizes",
+    "body": [
+     "Thirty middle school students met in Washington, D.C., for the Junior Innovators Challenge. They were picked from nearly 2,000 students. The winners were named on October 27.",
+     "The $25,000 top prize went to a 15-year-old from Florida. She built a cheap machine that uses a small fan and filter paper to catch bacteria in the air. It could help faraway towns check for health dangers.",
+     "Twin 14-year-old brothers from California each won $10,000 for a sprayer that helps stop wildfires from starting again. A 13-year-old from Puerto Rico won $10,000 for a weed blocker made from plantain peels."
+    ],
+    "fact": "A plantain looks like a big banana, but it is usually cooked before people eat it.",
+    "talk": "Which invention do you think will help the most people? Explain your thinking."
+   }
+  ],
+  "dot": [
+   {
+    "id": "brewers",
+    "section": "Sports",
+    "page": 1,
+    "headline": "The Brewers Are Champions!",
+    "deck": "",
+    "body": [
+     "The Milwaukee Brewers won the World Series! The World Series is the last and biggest contest in baseball each year.",
+     "Last week, we told you the Brewers won the first two games. They kept on winning.",
+     "On October 28, the Brewers played the Tampa Bay Rays in Game 5. The Brewers won 4 to 1.",
+     "A team needs to win 4 games to take the title. The Brewers won 4 games. The Rays won 1.",
+     "This is the first time the Brewers have ever won the World Series. The team began in 1969. Fans waited a very, very long time!",
+     "People in Milwaukee cheered and hugged. Some cried happy tears."
+    ],
+    "fact": "",
+    "talk": "Have you ever waited a long time for something good? How did it feel when it finally happened?"
+   },
+   {
+    "id": "election",
+    "section": "Nation",
+    "page": 2,
+    "headline": "Voters Pick a New Congress",
+    "deck": "",
+    "body": [
+     "On Tuesday, November 3, grown-ups all over the country voted. It was Election Day.",
+     "Voters chose who will work in Congress. Congress is the group that makes our country's laws. It has two parts. One part is the Senate. The other part is the House.",
+     "There are two big groups in Congress. They are called parties. One is the Democrats. The other is the Republicans.",
+     "Before this election, the Republicans had more seats in both parts. Now, the Democrats are expected to have more seats in both parts.",
+     "Some votes are still being counted. That takes time.",
+     "The new Congress will start work in January. Both parties will need to work together to make laws."
+    ],
+    "fact": "",
+    "talk": "If you could ask Congress to make one new rule, what would it be? Why?"
+   },
+   {
+    "id": "governor",
+    "section": "Local: New York",
+    "page": 2,
+    "headline": "New York Picks Its Governor",
+    "deck": "",
+    "body": [
+     "New York voted for a governor on Tuesday. A governor is the leader of a state.",
+     "Two people ran for the job. Kathy Hochul is a Democrat. She is the governor now. Bruce Blakeman is a Republican. He leads Nassau County. That is our county!",
+     "Most voters picked Kathy Hochul. She will be governor for four more years.",
+     "After the votes were counted, Bruce Blakeman called Kathy Hochul. He said congratulations. That means he told her \"good job\" for winning.",
+     "The governor works in Albany. Albany is the capital of New York. A capital is the city where a state's leaders work."
+    ],
+    "fact": "",
+    "talk": "Bruce Blakeman called to say congratulations after he lost. Why is it kind to do that when you lose a game?"
+   },
+   {
+    "id": "marathon",
+    "section": "Local: New York",
+    "page": 3,
+    "headline": "A Big Race Through New York",
+    "deck": "",
+    "body": [
+     "On Sunday, November 1, thousands of people ran the New York City Marathon. A marathon is a very long race. It is 26.2 miles long!",
+     "The runners went through all five parts of New York City. The parts are called boroughs. The race ended in Central Park.",
+     "A runner from Sweden won the men's race. It was the first marathon he ever ran!",
+     "A runner from Kenya won the women's race. An American runner came in second. She was only 6 seconds behind!",
+     "Some racers rode in wheelchairs. They pushed the wheels with their arms. They went very fast.",
+     "Crowds cheered for every runner, fast or slow."
+    ],
+    "fact": "",
+    "talk": "Would you rather run in a race or cheer for the runners? Why?"
+   },
+   {
+    "id": "swift",
+    "section": "Space",
+    "page": 3,
+    "headline": "Goodbye, Swift!",
+    "deck": "",
+    "body": [
+     "Swift is a telescope that NASA sent into space. A telescope helps us see things that are very far away.",
+     "Swift went up in 2004. That is 22 years ago! It looked for giant blasts of light far out in space.",
+     "Now Swift is falling back to Earth. NASA said it should come down on November 4.",
+     "Why is it falling? The Sun has been very busy. That made the air high above Earth puff up. The puffy air slowed Swift down.",
+     "Swift will get very hot as it falls. Most of it will burn up. Any small pieces left will most likely fall in the ocean.",
+     "Swift did a great job for a long time."
+    ],
+    "fact": "",
+    "talk": "Swift worked for 22 years. What is something you have had for a long time that you would be sad to say goodbye to?"
+   },
+   {
+    "id": "mars",
+    "section": "Science",
+    "page": 4,
+    "headline": "A Year on Pretend Mars",
+    "deck": "",
+    "body": [
+     "Four people just spent more than a year on \"Mars.\" But they never left Earth!",
+     "They lived in a pretend Mars home in Texas. NASA built it with a giant 3D printer. A 3D printer can build things one layer at a time.",
+     "The crew stayed inside for 378 days. They grew plants for food. They did science work. They exercised every day.",
+     "Their messages took a long time to reach home, just like on real Mars.",
+     "On October 31, the crew came out. They saw their families again!",
+     "Now NASA will learn from their trip. It will help real astronauts get ready for Mars one day."
+    ],
+    "fact": "",
+    "talk": "If you lived in a pretend Mars home for a year, what three things would you bring? Why?"
+   },
+   {
+    "id": "sky",
+    "section": "Sky Watch",
+    "page": 4,
+    "headline": "Shooting Stars and a Super Moon",
+    "deck": "",
+    "body": [
+     "November has lots to see in the night sky!",
+     "Look for shooting stars. A shooting star is not really a star. It is a tiny bit of space dust. It burns up high in the air and makes a bright streak.",
+     "On November 12, you might see a few shooting stars. Some may be big and bright!",
+     "On the mornings of November 17 and 18, look up before the Sun comes up. You may see more shooting stars.",
+     "On November 24, look for a supermoon. A supermoon is a full moon that is a little closer to Earth. It looks a little bigger and brighter.",
+     "Ask a grown-up to look with you!"
+    ],
+    "fact": "",
+    "talk": "What do you like best about the night sky? Why?"
+   },
+   {
+    "id": "dogprint",
+    "section": "World",
+    "page": 5,
+    "headline": "A Dog Left Its Mark",
+    "deck": "",
+    "body": [
+     "Scientists in Turkey found something cute. They found dog paw prints in very old bricks!",
+     "Turkey is a country. It is far away, across the ocean.",
+     "The bricks were made of mud. People long ago let the mud bricks dry in the sun. Then they used them to build walls.",
+     "A dog must have stepped on the bricks while they were still soft. Its paws pressed into the mud. Then the bricks dried hard.",
+     "The bricks are about 4,000 years old. That is very, very old!",
+     "The paw prints show that people and dogs were friends long ago, just like today."
+    ],
+    "fact": "",
+    "talk": "Dogs have been with people for a very long time. Why do you think people and dogs are such good friends?"
+   },
+   {
+    "id": "sloth",
+    "section": "Animals",
+    "page": 5,
+    "headline": "Hello, Baby Sloth!",
+    "deck": "",
+    "body": [
+     "A zoo in Texas has a new baby. It is a sloth!",
+     "The baby was born on October 25. Its mom is named Aluna. Its dad is named Sol.",
+     "This is the zoo's first baby sloth in 16 years.",
+     "Sloths move very slowly. They hang upside down in trees. They even sleep upside down!",
+     "The baby holds on tight to its mom. She keeps it warm and safe.",
+     "For now, the baby and its mom stay in a quiet place. Zoo workers check on them. Visitors will see the baby later."
+    ],
+    "fact": "",
+    "talk": "Sloths do everything slowly. What is something you like to do slowly? Why?"
+   },
+   {
+    "id": "inventors",
+    "section": "Kids Making News",
+    "page": 5,
+    "headline": "Young Inventors Win Big",
+    "deck": "",
+    "body": [
+     "Last week, we told you about young scientists in Washington, D.C. Now we know who won!",
+     "A 15-year-old girl from Florida won first prize. She made a machine that catches germs floating in the air. It uses a small fan and paper. It could help people in faraway towns stay healthy.",
+     "Two twin brothers from California won prizes too. They are 14. They made a sprayer that helps stop fires from starting again.",
+     "A 13-year-old girl from Puerto Rico won a prize too. She used banana-like fruit peels to help stop weeds.",
+     "These kids saw problems. Then they worked hard to fix them."
+    ],
+    "fact": "",
+    "talk": "What is a problem at school or at home you would like to invent something to fix?"
+   }
+  ]
+ }
+}
