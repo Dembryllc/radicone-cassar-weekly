@@ -1,0 +1,265 @@
+{
+ "date": "Sunday, December 20, 2026",
+ "editions": {
+  "star": [
+   {
+    "id": "okapi",
+    "section": "Animals",
+    "page": 1,
+    "headline": "London Zoo Welcomes a Rare Okapi Calf",
+    "deck": "Tai is the first okapi born at the zoo in six years.",
+    "body": [
+     "A rare okapi calf named Tai was born at the London Zoo on December 11. He is the first okapi born there since 2020.",
+     "An okapi has striped legs like a zebra, but its closest relative is the giraffe. People call it the African unicorn because it is so hard to find.",
+     "Tai's mother, Oni, carried him for more than fourteen months, and he stood up within minutes of being born.",
+     "Zoos around the world trade okapis so the species stays healthy. Few okapis are left in the forests of central Africa."
+    ],
+    "fact": "An okapi's tongue is long enough to wash its own eyelids.",
+    "talk": "Why do zoos in different countries work together on one species?"
+   },
+   {
+    "id": "cfp",
+    "section": "Sports",
+    "page": 2,
+    "headline": "BYU Takes Down the Defending Champion",
+    "deck": "A 100-yard return helped end Indiana's title defense.",
+    "body": [
+     "BYU beat Indiana 31 to 21 on Friday in the first round of the College Football Playoff. It was the first playoff win in BYU history.",
+     "Faletau Satuala caught an Indiana pass in his own end zone and ran it back 100 yards. It is the longest such return in playoff history.",
+     "BYU led 14 to 0 after one quarter and 28 to 14 at the half. Tommy Prassas sealed the win in the final minute.",
+     "Indiana finished the season 11 and 3. BYU, now 11 and 2, travels next to face top-ranked Georgia."
+    ],
+    "fact": "A 100-yard return is the longest play possible in football.",
+    "talk": "Indiana won the championship last year. Does that make this loss bigger news?"
+   },
+   {
+    "id": "ursids",
+    "section": "Sky Watch",
+    "page": 2,
+    "headline": "The Ursids Arrive, but the Moon May Win",
+    "deck": "Monday night's meteor shower runs into a very bright moon.",
+    "body": [
+     "The Ursid meteor shower peaks on the night of December 21. Skywatchers in dark places may count about ten meteors an hour.",
+     "This year the moon is nearly full and sits high in the sky. Its light will wash out all but the brightest streaks.",
+     "The meteors appear to stream from Ursa Minor, the little bear, near the North Star. That is how the shower got its name.",
+     "The dust itself comes from a comet called 8P/Tuttle. Earth passes through its trail every December."
+    ],
+    "fact": "A meteor is usually no bigger than a grain of sand.",
+    "talk": "Why does a bright moon make it harder to see a meteor?"
+   },
+   {
+    "id": "komodo",
+    "section": "Animals",
+    "page": 3,
+    "headline": "Eleven Komodo Dragons Hatch in Miami",
+    "deck": "It is the zoo's first Komodo hatching since 1998.",
+    "body": [
+     "Zoo Miami has eleven baby Komodo dragons. The eggs were laid in January and hatched in early September.",
+     "The mother, Havok, came from Toronto. The father, Ghidra, came from Los Angeles. Both were first-time parents.",
+     "All eleven are healthy. They will stay behind the scenes until they are big enough to be seen safely.",
+     "Some will move to other zoos. Spreading them out keeps the whole group strong."
+    ],
+    "fact": "A Komodo dragon can grow to ten feet long.",
+    "talk": "Why would a zoo send some of its babies to other zoos?"
+   },
+   {
+    "id": "narwhal",
+    "section": "Science",
+    "page": 3,
+    "headline": "The Narwhal's Narrow Menu",
+    "deck": "A new study finds narwhals depend on just a few kinds of prey.",
+    "body": [
+     "Narwhals are Arctic whales with a single long tusk. A new study looked at what they actually eat.",
+     "Researchers found that narwhals rely on only a few kinds of prey. They are specialists.",
+     "That matters because the Arctic is warming. When warmer water moves fish north, a picky hunter has fewer choices.",
+     "The work came from a polar research center in Japan. Scientists plan to keep tracking the whales."
+    ],
+    "fact": "A narwhal's tusk is really a tooth that grows through its lip.",
+    "talk": "Is it safer to eat many foods or to be very good at finding one?"
+   },
+   {
+    "id": "seabirds",
+    "section": "Science",
+    "page": 4,
+    "headline": "Seabirds Become Ocean Detectives",
+    "deck": "Tiny recorders on flying birds turned up boats nobody was tracking.",
+    "body": [
+     "Scientists at Oxford attached small recorders and trackers to seabirds. The birds then flew hundreds of miles over open water.",
+     "Seabirds often trail fishing boats, hoping for scraps. Wherever a bird circled and lingered, a boat was usually below.",
+     "Some of those boats had their location signals switched off. The birds found ships that satellites had missed.",
+     "The ocean is far too big to patrol by ship. Researchers say animals may become useful partners in watching it."
+    ],
+    "fact": "Some seabirds fly thousands of miles without touching land.",
+    "talk": "Is it fair to use wild animals to help do a human job?"
+   },
+   {
+    "id": "bhutan",
+    "section": "World",
+    "page": 4,
+    "headline": "Bhutan Is Declared Malaria-Free",
+    "deck": "A country that once had tens of thousands of cases now reports none.",
+    "body": [
+     "The World Health Organization has certified Bhutan as free of malaria. The small mountain country once had many thousands of cases a year.",
+     "Malaria spreads through mosquito bites. Bhutan fought it with bed nets, spraying, and careful tracking of every case.",
+     "To earn the title, a country must report no local spread for at least three years in a row.",
+     "Bhutan now joins a short list of countries that have done it. Health workers must keep watching so it does not return."
+    ],
+    "fact": "Malaria still sickens more than two hundred million people a year.",
+    "talk": "Why must a country keep working even after a disease is gone?"
+   },
+   {
+    "id": "foodbank",
+    "section": "Nation",
+    "page": 5,
+    "headline": "One Billion Dollars for Food Banks",
+    "deck": "MacKenzie Scott made the largest gift in Feeding America's history.",
+    "body": [
+     "MacKenzie Scott has given one billion dollars to Feeding America. The group announced the gift on December 15.",
+     "The money will be shared by more than 250 food banks. Another 75 million dollars goes to the national office.",
+     "The gift comes with almost no strings attached. Each food bank decides how to spend its own share.",
+     "City Harvest in New York City will receive 8.5 million dollars. It is the largest gift in the group's history."
+    ],
+    "fact": "Feeding America works with food banks in every state.",
+    "talk": "Why might a food bank want a gift with no rules attached?"
+   }
+  ],
+  "dot": [
+   {
+    "id": "okapi",
+    "section": "Animals",
+    "page": 1,
+    "headline": "A Rare Baby Okapi Is Born",
+    "deck": "",
+    "body": [
+     "A baby okapi was born at the London Zoo, and his name is Tai.",
+     "He is the first okapi born at that zoo since 2020.",
+     "An okapi has stripes like a zebra. But its closest relative is the giraffe.",
+     "Tai's mother is named Oni. She carried him for more than 14 months.",
+     "Tai stood up within minutes and was soon walking around.",
+     "Okapis are rare in the wild. Zoos work together to help them."
+    ],
+    "fact": "",
+    "talk": "Which animal does an okapi remind you of most? Why?"
+   },
+   {
+    "id": "cfp",
+    "section": "Sports",
+    "page": 2,
+    "headline": "BYU Wins Its First Playoff Game",
+    "deck": "",
+    "body": [
+     "BYU beat Indiana 31 to 21 on Friday night.",
+     "It was BYU's first win in the College Football Playoff.",
+     "The game was played in Provo, Utah. The home crowd was loud.",
+     "Indiana won the title last year. Now its season is over.",
+     "One BYU player caught a pass and ran it back 100 yards.",
+     "BYU plays Georgia next."
+    ],
+    "fact": "",
+    "talk": "What would it feel like to run 100 yards with the ball?"
+   },
+   {
+    "id": "ursids",
+    "section": "Sky Watch",
+    "page": 2,
+    "headline": "A Meteor Shower Peaks This Week",
+    "deck": "",
+    "body": [
+     "The Ursid meteor shower peaks Monday night.",
+     "You might see about ten meteors an hour.",
+     "But the moon will be very bright this week.",
+     "Bright moonlight hides most meteors from our eyes.",
+     "The meteors seem to come from near the North Star.",
+     "The dust comes from an old comet."
+    ],
+    "fact": "",
+    "talk": "Have you ever seen a shooting star? Where were you?"
+   },
+   {
+    "id": "komodo",
+    "section": "Animals",
+    "page": 3,
+    "headline": "Eleven Dragons Hatch at a Zoo",
+    "deck": "",
+    "body": [
+     "Zoo Miami has eleven baby Komodo dragons.",
+     "They hatched in early September.",
+     "The zoo had not hatched any since 1998.",
+     "The mother is named Havok. The father is named Ghidra.",
+     "Both were parents for the first time.",
+     "The babies will stay out of sight until they grow."
+    ],
+    "fact": "",
+    "talk": "Why might a zoo keep baby animals away from visitors at first?"
+   },
+   {
+    "id": "narwhal",
+    "section": "Science",
+    "page": 3,
+    "headline": "Narwhals Are Picky Eaters",
+    "deck": "",
+    "body": [
+     "A narwhal is a whale with one long tusk.",
+     "People call it the unicorn of the sea.",
+     "Scientists just studied what narwhals eat.",
+     "They eat only a few kinds of fish.",
+     "Picky eaters can struggle when their food moves away.",
+     "The Arctic is changing. Scientists will keep watching."
+    ],
+    "fact": "",
+    "talk": "Are you a picky eater? What happens when your favorite food runs out?"
+   },
+   {
+    "id": "seabirds",
+    "section": "Science",
+    "page": 4,
+    "headline": "Birds Help Find Hidden Ships",
+    "deck": "",
+    "body": [
+     "Scientists put tiny recorders on seabirds.",
+     "The birds fly far out over the ocean.",
+     "The recorders track where the birds go.",
+     "Seabirds often follow fishing boats to grab a meal.",
+     "So the birds led scientists right to the boats.",
+     "Some of those boats were hiding."
+    ],
+    "fact": "",
+    "talk": "What other animal could help people find something far away?"
+   },
+   {
+    "id": "bhutan",
+    "section": "World",
+    "page": 4,
+    "headline": "A Country Beats Malaria",
+    "deck": "",
+    "body": [
+     "Bhutan is a small country in the mountains.",
+     "It used to have thousands of malaria cases.",
+     "Malaria is a sickness spread by mosquitoes.",
+     "Now Bhutan has no cases at all.",
+     "Health leaders made it official this week.",
+     "It took many years of hard work."
+    ],
+    "fact": "",
+    "talk": "What is one healthy habit your class could work on all year?"
+   },
+   {
+    "id": "foodbank",
+    "section": "Nation",
+    "page": 5,
+    "headline": "A Huge Gift for Food Banks",
+    "deck": "",
+    "body": [
+     "A woman named MacKenzie Scott gave away one billion dollars.",
+     "The money goes to food banks across the country.",
+     "A food bank gives free food to families who need it.",
+     "More than 250 food banks will share the gift.",
+     "One food bank in New York City gets 8.5 million dollars.",
+     "It is the biggest gift those food banks have ever had."
+    ],
+    "fact": "",
+    "talk": "If your class had a hundred dollars to give away, who would you help?"
+   }
+  ]
+ }
+}
