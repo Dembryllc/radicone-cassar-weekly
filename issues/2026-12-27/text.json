@@ -1,0 +1,265 @@
+{
+ "date": "Sunday, December 27, 2026",
+ "editions": {
+  "star": [
+   {
+    "id": "cat",
+    "section": "Animals",
+    "page": 1,
+    "headline": "The First New Cat in a Century",
+    "deck": "Scientists named the tilcayo cat, found high in the forests of Bolivia.",
+    "body": [
+     "Scientists this year named a new kind of wild cat, the tilcayo. It is the first living cat species named in more than a hundred years.",
+     "The tilcayo is a small spotted cat. It lives in the Yungas, a cool and cloudy forest on the eastern side of the Andes Mountains in Bolivia.",
+     "People had photographed this cat before, but they thought it was another kind of tiger cat. A team studied the genes of 38 cats to sort it out.",
+     "The genes showed five kinds of tiger cat, not the two to four the team expected. Scientists still do not know how many tilcayo cats are out there."
+    ],
+    "fact": "The last new living cat named by scientists was the Uruguayan pampas cat, back in 1923.",
+    "talk": "Why might a brand-new animal stay unknown for so long, even when people have seen it?"
+   },
+   {
+    "id": "hippo",
+    "section": "Nation",
+    "page": 2,
+    "headline": "A Rare Pygmy Hippo Arrives in Virginia",
+    "deck": "The calf was born four days before Christmas and weighed 13 pounds.",
+    "body": [
+     "A male pygmy hippo was born at the Metro Richmond Zoo in Virginia on December 21, and the calf weighed 13 pounds.",
+     "His parents are Iris and Corwin. The zoo said Iris gave birth without any trouble and that the calf is doing well.",
+     "A pygmy hippo is much smaller than the hippos most people picture, so a grown one weighs about as much as a large pig rather than a car.",
+     "The species is endangered. Fewer than 2,500 grown pygmy hippos are thought to be left in the wild, so every single calf matters."
+    ],
+    "fact": "A pygmy hippo's skin gives off a pink oil that works like sunscreen.",
+    "talk": "Zoos keep careful records of every rare animal born. Why would that be useful?"
+   },
+   {
+    "id": "quadrantids",
+    "section": "Sky Watch",
+    "page": 2,
+    "headline": "A Dark Sky for January's Meteors",
+    "deck": "The Quadrantids peak on January 3 and 4, with almost no moon in the way.",
+    "body": [
+     "The first big meteor shower of 2027 peaks on the night of January 3 into January 4. It is called the Quadrantid shower.",
+     "Under a dark sky, watchers can sometimes count more than a hundred meteors an hour. The peak is short, though, lasting only about six hours.",
+     "This year the moon is a thin waning crescent, so it will barely brighten the sky. Last week's Ursid shower was washed out by a nearly full moon.",
+     "The meteors come from far in the north of the sky. Look in the hours after midnight, when that part of the sky climbs highest."
+    ],
+    "fact": "Different sources predict the peak within a few hours of each other, so watchers plan for a window, not a minute.",
+    "talk": "Why would scientists give a range of times for a meteor peak instead of one exact time?"
+   },
+   {
+    "id": "numbat",
+    "section": "World",
+    "page": 3,
+    "headline": "The Numbat Moves Off the Endangered List",
+    "deck": "Decades of work in Australia paid off for a small, striped termite eater.",
+    "body": [
+     "The numbat, a small striped mammal from Australia, moved from Endangered to Near Threatened this year on the world's main list of species at risk.",
+     "That list is kept by a group of scientists who track how every species is doing. Moving down a step means the numbat is in less danger than before.",
+     "Numbats eat almost nothing but termites, and a single numbat can eat thousands in a day. They were once found across much of southern Australia.",
+     "The change took decades. Conservation teams fenced off safe land, controlled foxes and cats, and moved numbats into places they had vanished from."
+    ],
+    "fact": "A numbat has no real teeth for chewing. It uses a long, sticky tongue instead.",
+    "talk": "A species moving down a step is good news but not the finish line. What should happen next?"
+   },
+   {
+    "id": "snowleopard",
+    "section": "Science",
+    "page": 3,
+    "headline": "At Last, a Number for Snow Leopards",
+    "deck": "A global study estimates about 6,118 grown snow leopards in the wild.",
+    "body": [
+     "Scientists this year finished the first careful count of snow leopards across the world. They estimate about 6,118 grown cats in the wild.",
+     "Snow leopards live in the high mountains of Asia, where the ground is rock and snow. Their thick pale fur hides them almost perfectly, so they are very hard to spot.",
+     "Researchers used camera traps, tracks and genetic samples across many countries, then put the pieces together into one estimate.",
+     "The scientists were careful about what the number means. A higher count than expected is not proof the species is recovering, only that we can now measure it."
+    ],
+    "fact": "A snow leopard's tail is nearly as long as its body. It helps the cat balance on steep rock.",
+    "talk": "The scientists warned against good news being misread. Why would they do that?"
+   },
+   {
+    "id": "reptiles",
+    "section": "World",
+    "page": 4,
+    "headline": "Three New Reptiles Get Legal Protection",
+    "deck": "Mexico is adding three recently discovered species to its endangered list.",
+    "body": [
+     "Mexico is moving to protect three reptiles that scientists found only recently. The news came on December 23.",
+     "Reptiles include lizards, snakes and turtles. A newly found animal is often rare. Scientists may know very little about it.",
+     "Legal protection matters because it brings rules. It can limit building and digging where the animal lives.",
+     "Naming an animal is only a first step. Until it is on a protected list, nothing keeps its home safe."
+    ],
+    "fact": "A species can be named by scientists and still have no legal protection anywhere.",
+    "talk": "Should a brand-new species be protected right away, before scientists know much about it? Explain."
+   },
+   {
+    "id": "cfp",
+    "section": "Sports",
+    "page": 4,
+    "headline": "The Playoff Reaches the Quarterfinals",
+    "deck": "Miami, Texas, Iowa and BYU won the opening round. The next games start December 30.",
+    "body": [
+     "The College Football Playoff has reached the quarterfinal round. Those games begin on December 30, after a short break for the holidays.",
+     "Miami needed double overtime to beat Texas Tech in the opening round on December 20. Overtime is the extra time played when a game ends tied.",
+     "Texas had an easier night, beating Boise State 44 to 18. Iowa and BYU also won their first-round games to move on.",
+     "A playoff is a bracket. Win and you play again; lose once and your season is over, no matter how good your record was."
+    ],
+    "fact": "A team can finish the season with only one loss and still be out, because the loss came in the playoff.",
+    "talk": "Is one game a fair way to decide which team is better? Give a reason."
+   },
+   {
+    "id": "shrew",
+    "section": "Science",
+    "page": 5,
+    "headline": "A New Mammal, Found at Home",
+    "deck": "The Miipuvuchi shrew is the first of its kind described in the U.S. in 88 years.",
+    "body": [
+     "Scientists have described the Miipuvuchi shrew, a tiny mammal found in the United States. It is the first new land mammal named here in 88 years from freshly collected animals.",
+     "A shrew is small, with a long pointed snout. Shrews look like mice but are not rodents. Many hunt insects almost nonstop.",
+     "Most new mammals are named in rain forests far away. Finding one here is a reminder that nearby places are not fully explored.",
+     "Naming a species takes care. Researchers compare bones, measurements and genes before deciding an animal is its own kind."
+    ],
+    "fact": "Some shrews must eat every few hours or they will not survive the day.",
+    "talk": "Why might a small animal go unnoticed longer than a large one?"
+   }
+  ],
+  "dot": [
+   {
+    "id": "cat",
+    "section": "Animals",
+    "page": 1,
+    "headline": "A New Kind of Cat",
+    "deck": "",
+    "body": [
+     "Scientists found a new kind of wild cat this year. They named it the tilcayo cat.",
+     "It lives high in the mountains of Bolivia. That is a country in South America.",
+     "The cat is small and covered in spots. It hunts in a wet, cloudy forest.",
+     "People had seen this cat before. But everyone thought it was a different kind of cat.",
+     "Then scientists studied its genes. Genes are the tiny instructions inside every animal.",
+     "The genes showed it was its own kind. No new living cat had been named in over 100 years."
+    ],
+    "fact": "",
+    "talk": "If you found a brand-new animal, what would you name it? Tell why."
+   },
+   {
+    "id": "hippo",
+    "section": "Nation",
+    "page": 2,
+    "headline": "A Baby Hippo for the Holidays",
+    "deck": "",
+    "body": [
+     "A baby hippo was born at a zoo in Virginia on December 21.",
+     "He is a pygmy hippo. Pygmy means small.",
+     "He weighed 13 pounds when he was born.",
+     "His mother is named Iris. His father is named Corwin.",
+     "The birth went well, and the zoo says the calf is healthy.",
+     "Pygmy hippos are endangered. Fewer than 2,500 grown ones are left in the wild."
+    ],
+    "fact": "",
+    "talk": "Why do you think people get excited about a baby animal at a zoo?"
+   },
+   {
+    "id": "quadrantids",
+    "section": "Sky Watch",
+    "page": 2,
+    "headline": "The First Meteors of 2027",
+    "deck": "",
+    "body": [
+     "A meteor shower will light up the sky in early January.",
+     "It is called the Quadrantids. It peaks on the night of January 3.",
+     "On a dark night you might see a lot of meteors. Some years people count over 100 in an hour.",
+     "This time the moon will be a thin sliver. A small moon means a dark sky.",
+     "A dark sky is good. Bright moonlight hides meteors.",
+     "The best time to look is after midnight, before the sun comes up."
+    ],
+    "fact": "",
+    "talk": "Would you stay up late to watch meteors? Say why or why not."
+   },
+   {
+    "id": "numbat",
+    "section": "World",
+    "page": 3,
+    "headline": "An Animal Is Doing Better",
+    "deck": "",
+    "body": [
+     "The numbat is a small striped animal from Australia.",
+     "It eats termites. It can eat thousands of them in one day.",
+     "For a long time the numbat was endangered. That means it was close to dying out.",
+     "This year that changed. Experts moved it to a safer group on their list.",
+     "The new group is called Near Threatened. It still needs help, but it is doing better.",
+     "People worked for many years to get here. They protected land and kept predators away."
+    ],
+    "fact": "",
+    "talk": "What is one thing your class could protect or take care of? Say why you picked it."
+   },
+   {
+    "id": "snowleopard",
+    "section": "Science",
+    "page": 3,
+    "headline": "Counting the Snow Leopards",
+    "deck": "",
+    "body": [
+     "Snow leopards live high in the mountains of Asia.",
+     "They are very hard to find. Their fur blends into the rock and snow.",
+     "Nobody really knew how many there were.",
+     "This year scientists finished a big count. They think there are about 6,118 grown snow leopards.",
+     "That number is bigger than some people guessed.",
+     "But scientists say it does not mean the cats are safe yet. It just means we finally have a number."
+    ],
+    "fact": "",
+    "talk": "Why is it useful to count something before you try to help it?"
+   },
+   {
+    "id": "reptiles",
+    "section": "World",
+    "page": 4,
+    "headline": "Mexico Protects Three New Reptiles",
+    "deck": "",
+    "body": [
+     "Mexico wants to protect three reptiles.",
+     "A reptile is a lizard, a snake or a turtle.",
+     "All three were found only a short time ago.",
+     "Protecting an animal means there are rules.",
+     "People cannot build or dig where it lives.",
+     "The news came out on December 23."
+    ],
+    "fact": "",
+    "talk": "What rules would you make to keep a wild animal's home safe?"
+   },
+   {
+    "id": "cfp",
+    "section": "Sports",
+    "page": 4,
+    "headline": "Four Teams Left Standing",
+    "deck": "",
+    "body": [
+     "The college football playoff is down to eight teams.",
+     "The next round starts on December 30.",
+     "Miami got in by winning a very close game.",
+     "That game went to double overtime. Overtime is extra time when the score is tied.",
+     "Texas won big. The score was 44 to 18.",
+     "BYU and Iowa also won their first games."
+    ],
+    "fact": "",
+    "talk": "Would you rather win a game by a lot or win a close one? Say why."
+   },
+   {
+    "id": "shrew",
+    "section": "Science",
+    "page": 5,
+    "headline": "A New Animal in America",
+    "deck": "",
+    "body": [
+     "Scientists named a new animal found in the United States.",
+     "It is a shrew. A shrew is a tiny animal with a pointy nose.",
+     "It is called the Miipuvuchi shrew.",
+     "Shrews look a little like mice, but they are not rodents.",
+     "This is the first new land mammal found this way in the United States in 88 years.",
+     "That means new animals can still be found close to home."
+    ],
+    "fact": "",
+    "talk": "Where near your school might an animal hide without anyone noticing?"
+   }
+  ]
+ }
+}

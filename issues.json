@@ -1,5 +1,70 @@
 [
   {
+    "slug": "2026-12-27",
+    "date": "Sunday, December 27, 2026",
+    "label": "Our 2026 Year in Review",
+    "number": 10,
+    "volume": 1,
+    "cover": "The First New Cat in a Century",
+    "headlines": [
+      "The First New Cat in a Century",
+      "A Rare Pygmy Hippo Arrives in Virginia",
+      "A Dark Sky for January's Meteors",
+      "The Numbat Moves Off the Endangered List",
+      "At Last, a Number for Snow Leopards",
+      "Three New Reptiles Get Legal Protection",
+      "The Playoff Reaches the Quarterfinals",
+      "A New Mammal, Found at Home"
+    ],
+    "editions": {
+      "star": {
+        "pdf": "issues/2026-12-27/edition-star.pdf",
+        "pages": [
+          "issues/2026-12-27/star-01.jpg",
+          "issues/2026-12-27/star-02.jpg",
+          "issues/2026-12-27/star-03.jpg",
+          "issues/2026-12-27/star-04.jpg",
+          "issues/2026-12-27/star-05.jpg",
+          "issues/2026-12-27/star-06.jpg",
+          "issues/2026-12-27/star-07.jpg",
+          "issues/2026-12-27/star-08.jpg",
+          "issues/2026-12-27/star-09.jpg",
+          "issues/2026-12-27/star-10.jpg",
+          "issues/2026-12-27/star-11.jpg",
+          "issues/2026-12-27/star-12.jpg",
+          "issues/2026-12-27/star-13.jpg",
+          "issues/2026-12-27/star-14.jpg",
+          "issues/2026-12-27/star-15.jpg"
+        ]
+      },
+      "dot": {
+        "pdf": "issues/2026-12-27/edition-dot.pdf",
+        "pages": [
+          "issues/2026-12-27/dot-01.jpg",
+          "issues/2026-12-27/dot-02.jpg",
+          "issues/2026-12-27/dot-03.jpg",
+          "issues/2026-12-27/dot-04.jpg",
+          "issues/2026-12-27/dot-05.jpg",
+          "issues/2026-12-27/dot-06.jpg",
+          "issues/2026-12-27/dot-07.jpg",
+          "issues/2026-12-27/dot-08.jpg",
+          "issues/2026-12-27/dot-09.jpg",
+          "issues/2026-12-27/dot-10.jpg",
+          "issues/2026-12-27/dot-11.jpg",
+          "issues/2026-12-27/dot-12.jpg",
+          "issues/2026-12-27/dot-13.jpg",
+          "issues/2026-12-27/dot-14.jpg",
+          "issues/2026-12-27/dot-15.jpg"
+        ]
+      }
+    },
+    "activities": {
+      "star": "issues/2026-12-27/activities-star.html",
+      "dot": "issues/2026-12-27/activities-dot.html"
+    },
+    "text": "issues/2026-12-27/text.json"
+  },
+  {
     "slug": "2026-12-20",
     "date": "Sunday, December 20, 2026",
     "label": "",
